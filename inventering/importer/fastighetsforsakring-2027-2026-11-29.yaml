@@ -1,0 +1,30 @@
+id: "K-FASTIGHETSFORS-2027-20261129"
+registrerad: "2026-11-29"
+försäkring: "FORS-FASTIGHET-TRYGGHANSA-2027"
+beställarbekräftelse:
+  id: "K-FASTIGHETSFORS-GODKANNANDE-20261129"
+  uppgifter:
+    - "Registrera inlästa uppgifter."
+    - "1983 och 1984 kan avse byggstart respektive byggslut; exakt koppling ej fastställd."
+dokument:
+  -
+    fil: "Förmedlarinformation 2026-10-01.pdf"
+    sidor: 5
+    sha256: "3e1a82c4deee84d6a7e2c18b8c90d959d9e084c544ddf7d9355c58bc5e8bda53"
+  -
+    fil: "Försäkringsbrev - 25-41922165.pdf"
+    sidor: 10
+    sha256: "5b92f46166f84dcbd3955d332088534c3967dd3fc0ae4e27e49023898f46fa8c"
+  -
+    fil: "Trygg Hansa 25-4192216 - Bruttofaktura - 1369677.pdf"
+    sidor: 2
+    sha256: "418ba0694545637281514794fc7f3b8f5a8a52e439da38f0e9e745c8e0c89c94"
+original_publicerade: false
+fullständiga_villkor_mottagna: false
+kontroll:
+  dokument: 3
+  sidor: 17
+  hänvisade_villkor: 18
+  unika_fakturor: 1
+  fakturatotal_SEK: 143743
+avgränsning: "Original kvar i dokumentarkiv. Sökbar dokumentation av tillgängligt brev och faktura, inte fullständiga villkor. Åldersavdrag och skadeundantag kan inte rekonstrueras från marknadsöversikt."

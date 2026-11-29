@@ -20,15 +20,12 @@ förmedlarmejl:
     - "Förmedlaren ska hjälpa föreningen hitta annan försäkringslösning inför 2027."
   original_och_personliga_kontaktuppgifter_publicerade: false
 inför_2027:
-  föreslagen_försäkringsgivare: "Trygg-Hansa"
-  status: "Offert mottagen enligt beställaren; försäkringsbrev inväntas"
-  offert_granskad: false
-  försäkringsbrev_mottaget: false
-  period_från: null
-  period_till: null
-  premie: null
-  omfattning: "Inte registrerad som bekräftat skydd"
-  kommentar: "Ingen automatisk förnyelse av Folksam/Gallagher för 2027 antas. Ingen offertaccept, betalning eller startdag härleds enbart från att offert mottagits."
+  försäkringsgivare: "Trygg-Hansa"
+  status: "Försäkringsbrev mottaget och registrerat 2026-11-29 för 2027; fullständiga villkor inväntas"
+  försäkringsbrev_mottaget: true
+  försäkring: "FORS-FASTIGHET-TRYGGHANSA-2027"
+  dokumentation: "forsakringar/fastighet-2027.yaml"
+  kommentar: "2026 års Folksam-historik bevaras; betalning av 2027 års premie ännu okänd."
 historiska_försäkringsbrev: "Äldre år i Avtal.zip är historiska källor, inte parallellt aktiva skydd; inte detaljregistrerade i denna omgång."
 källor:
   - "K-FASTIGHETSFORS-2026-20261123"

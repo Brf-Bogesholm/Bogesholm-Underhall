@@ -2506,3 +2506,32 @@ fakturor:
     källor:
       - "K-TIKI-FORSAKRING-20261123"
       - "K-TIKI-BETALNING-20261123"
+  -
+    id: "F-2026-SAKRA-1369677"
+    fakturanummer: "1369677"
+    leverantör: "Säkra AB"
+    organisationsnummer: "556534-9270"
+    fakturadatum: "2026-11-25"
+    förfallodatum: "2026-12-28"
+    period_från: "2027-01-01"
+    period_till: "2027-12-31"
+    försäkring: "FORS-FASTIGHET-TRYGGHANSA-2027"
+    valuta: "SEK"
+    att_betala: 143743
+    moms: null
+    momskommentar: "Förmedlarersättningen anges undantagen moms i fakturan. Ingen moms specificerad för premien; ingen moms antas."
+    betalningsstatus: "Okänd"
+    betalningsdatum: null
+    rader:
+      -
+        id: "F-2026-SAKRA-1369677-R1"
+        benämning: "Fastighetsförsäkring 2027-01-01–2027-12-31"
+        belopp: 143743
+        delbelopp:
+          riskpremie: 114620
+          ersättning_till_Säkra: 29123
+        kommentar: "En fakturarad; delbeloppen framgår av försäkringsbrev och fakturaförklaring. Inte ytterligare kostnader."
+    källor:
+      - "K-FASTIGHETSFORS-2027-20261129"
+      - "K-FASTIGHETSFORS-GODKANNANDE-20261129"
+    kommentar: "Tjänsteperiod 2027, fakturadatum 2026. Ingen installationsåtgärd. OCR och betalningskonton publiceras inte."

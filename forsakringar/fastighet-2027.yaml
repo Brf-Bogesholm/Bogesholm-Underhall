@@ -1,0 +1,290 @@
+försäkring: "FORS-FASTIGHET-TRYGGHANSA-2027"
+registrerad: "2026-11-29"
+källhänvisning: "Försäkringsbrevets tryckta sidnummer används; PDF-sida är tryckt sida + 1. Följebrevet är PDF-sida 1."
+avgränsning: "Samtliga tillgängliga sakuppgifter i försäkringsbrevet dokumenteras. Fullständiga villkor, undantag, säkerhetsföreskrifter, värderingsregler och åldersavdrag är inte levererade. Inget individuellt skadeersättningsbesked eller generell ersättningsgaranti."
+basbelopp_enligt_brev:
+  år: 2027
+  SEK: 59600
+  kontroll: "Återgivet från brevet, inte självständigt verifierat officiellt prisbasbelopp. Beräknade kronor nedan använder brevets belopp."
+byggnadsår:
+  enligt_försäkringsbrev: 1983
+  befintligt_register: 1984
+  beställaruppgift: "Både 1983 och 1984 kan vara rimliga beroende på byggstart respektive byggslut."
+  säker_koppling_till_byggstart_eller_byggslut: false
+  hantering: "Bevara båda källuppgifterna. Befintliga byggnadsår ändras inte."
+försäkringsställen:
+  -
+    nummer: 1
+    fastighet: "Bågen 1"
+    originalbeskrivning: "Bostadshus - Högalidsvägen 51-63"
+    sida: 2
+  -
+    nummer: 2
+    fastighet: "Bågen 2"
+    originalbeskrivning: "Bostadshus samt Garage - Högalidsvägen 65-79"
+    sida: 3
+gemensam_omfattning_per_ställe:
+  byggnad: "Fullvärde"
+  momsuppgift_enligt_brev: "Försäkringstagaren är inte momspliktig; inte en ny verifiering av aktuell momsregistrering."
+  brand_självrisk_basbelopp: 0.2
+  vatten_självrisk_basbelopp: 2
+  inbrott_självrisk_basbelopp: 0.2
+  maskin_självrisk_basbelopp: 0.2
+  allrisk_byggnad:
+    belopp_basbelopp: 10
+    självrisk_basbelopp: 0.2
+  olycksfall_boende_och_besökare:
+    belopp_per_skada_basbelopp: 10
+    självrisk_SEK: 0
+  skadedjur:
+    omfattning: "Sanering i bostadslägenheter eller kontor"
+    försäkringsgivare: "Nomor Försäkring AB"
+    anmälan: "nomor.se"
+    självrisk_SEK: 0
+    avgränsning: "Ersätter inte automatiskt separat Anticimex-avtal om SMART avloppsfälla."
+  hyresförlust: "Ingår; fullständiga begränsningar saknas"
+  glas:
+    belopp_basbelopp: 10
+    självrisk_basbelopp: 0.2
+    omfattning: "Samtliga fönster oavsett storlek upp till försäkringsbeloppet"
+  olja:
+    högsta_ersättning_basbelopp: 15
+    självrisk: "Samma som brand på respektive försäkringsställe"
+utomhusteknik_bågen2:
+  sida: 3
+  solceller:
+    belopp_SEK: 1230000
+    värdering: "Helvärde"
+    placering_enligt_brev: "På byggnad"
+  laddboxar:
+    belopp_SEK: 500000
+    värdering: "Helvärde"
+    placering_enligt_brev: "Fasad och mark"
+  självrisk_basbelopp: 0.2
+  kommentar: "Försäkringens placeringsuppgift ändrar inte utrustningsregistrets faktiskt dokumenterade placeringar."
+fribelopp:
+  sida: 5
+  gäller: "Samtliga försäkringsställen där byggnader försäkrats; respektive grundsjälvrisk"
+  byggnad_uthus_förråd_garage: "Beloppslöst högst 30 m² i brevets tabell, ändrat till tillkommande byggnader upp till 100 m² enligt Plus-följebrevet."
+  myndighetskrav_basbelopp: 20
+  kulturhistoriskt_eller_konstnärligt: "20 basbelopp i tabellen, ändrat till 50 enligt följebrevet."
+  trädgård_tomt_markanläggning_basbelopp: 5
+  fastighetsinventarier_basbelopp: 5
+  ritningar_arkivalier_datainformation_programlicenser_basbelopp: 2
+  pengar_i_godkänt_värdeskåp_ej_rån_basbelopp: 1
+  pengar_i_lokal_ej_rån_basbelopp: 0.2
+  pengar_vid_rån_basbelopp: 2
+  arbetstagares_egendom_ej_pengar_och_värdehandlingar_basbelopp: 0.2
+byggherreansvar:
+  sida: 5
+  belopp_SEK: 1000000
+  självrisk_basbelopp: 0.2
+  geografi: "Sverige"
+  undantag:
+    - "Enskild entreprenad där hela projektets sammanlagda kontraktssummor överstiger 10000000 kr."
+    - "För uppräknade specialentreprenader: bro, viadukt, bergrum, tunnel, atomkraftverk, petrokemisk industri, dammbyggnad, vattenkraftstation, hamnanläggning eller arbeten under, i eller ovanför vattendrag, sjö eller hav gäller undantag om projektets sammanlagda kontraktssummor överstiger 1000000 kr."
+    - "Pålnings-, spontnings- och sprängningsarbeten samt skador genom ändring av grundvattennivån omfattas inte enligt brevet."
+rättsskydd_fastighet:
+  sida: 5
+  belopp_basbelopp: 5
+  självrisk: "0,2 basbelopp per tvist samt 20 procent av överskjutande kostnad"
+  utökning: "Utökad omfattning anges på sida 7; detaljer saknas."
+juristhjälpen:
+  sida: 6
+  försäkringsgivare: "HELP Forsikring A/S"
+  omfattning: "Svensk lag och svensk domstol. Arbetsrätt, körkortsfrågor samt ID- och bolagskapning enligt villkor."
+  rådgivning_timmar_per_år: 10
+  tvist_belopp_basbelopp_per_år: 10
+  självrisk_rådgivning_SEK: 0
+  självrisk_tvist_basbelopp: 0.2
+  allmän_vägledning: "10 timmar/år i frågor med anknytning till verksamheten och vissa avtal enligt villkor; ingen extra separat 10-timmarspott antas."
+egna_transporter:
+  sida: 6
+  omfattning: "Plötslig och oförutsedd skada på försäkrad egendom som transporteras med egna transportmedel"
+  högsta_ersättning_basbelopp: 2
+tjänsteresa:
+  sida: 6
+  vård_resa: "Nödvändiga och skäliga kostnader"
+  personlig_egendom_SEK: 60000
+  varav_stöldbegärlig_SEK: 20000
+  arbetsgivares_egendom_SEK: 25000
+  resgodsförsening_SEK: 3000
+  resgodsförsening_efter_24h: "Dubbelt försäkringsbelopp"
+  invaliditet_före_69år_SEK: 800000
+  dödsfall_SEK: 90000
+  försening_allmänt_färdmedel_SEK: 3000
+  resestartskydd_SEK: 25000
+  kris:
+    behandlingar_högst: 10
+    ersättning_högst_SEK: 30000
+  självriskskydd: "Högst 10000 kr per försäkring för egen privat bil på tjänsteresa och vid skada hemma avseende privat villa/hem- och bilförsäkring under tjänsteresa utomlands."
+  rättsskydd_privata_SEK: 300000
+  ansvar_privata_SEK: 10000000
+  överfall: "Fysisk personskada ingår"
+  anställda_intervall: "0–4 enligt brevet; inte verifierat personalantal"
+  medresenär_familj: false
+  undantag: "Resor till områden som UD avråder från enligt brevet"
+  självrisk: "Ingen utom mobiltelefoner, surfplattor och bärbara datorer 1500 kr; rättsskydd 1000 kr och 10 procent av överskjutande kostnader."
+fastighetsägaransvar:
+  sida: 7
+  belopp_SEK: 10000000
+  självrisk_basbelopp: 0.2
+utökat_BRF_skydd:
+  sida: 7
+  allrisk:
+    belopp_basbelopp: 10
+    självrisk: "10 procent av skadebeloppet, lägst 0,5 basbelopp"
+  styrelseansvar:
+    brev_belopp_SEK: 2000000
+    följebrev_ändrat_belopp_SEK: 5000000
+    självrisk_SEK: 0
+  skadeståndsgaranti:
+    belopp_SEK: 1000000
+    självrisk_basbelopp: 0.07
+  förmögenhetsbrott:
+    belopp_SEK: 1000000
+    självrisk: "Enligt avtal dock lägst 0,5 basbelopp"
+  hyresförlust: "Utökad omfattning; fullständigt villkor saknas"
+  rättsskydd: "Utökad omfattning; fullständigt villkor saknas"
+kollektiv_bostadsrätt:
+  sida: 7
+  lägenheter: 78
+  omfattning: "Egendomsskada i bostadsrättslägenhet. Grundskydd enligt avsnitt C och utökad bostadsrätt enligt E."
+  hänvisning: "Boendeförsäkring 2023-06-01 avsnitt A, B, F och G i tillämpliga delar samt P 1:11 i översikten."
+  grundsjälvrisk_SEK: 1800
+  fullständiga_villkor_mottagna: false
+följebrev_plus:
+  pdf_sida: 1
+  styrelseansvar_SEK: 5000000
+  kulturhistoriskt_konstnärligt_basbelopp: 50
+  tillkommande_byggnader_högst_m2: 100
+  avskrivningsbegränsning: "Sekundärlägenhet; belopp och detaljer saknas i följebrevet"
+  hänvisning: "SÖ 71; Bas hänvisar till SÖ 72. Ingen separat Bas-försäkring antas."
+självriskprincip:
+  sida: 8
+  regel: "Särskilda självrisker kan gälla. Vid särskild självrisk gäller lägst denna; högre vald grundsjälvrisk gäller om den överstiger den särskilda."
+  beräknat_med_brevets_basbelopp:
+    vatten_SEK: 119200
+    grund_0_2_SEK: 11920
+    halvt_basbelopp_SEK: 29800
+säkerhetsföreskrifter:
+  sida: 8
+  innehåll: "Brevet anger att föreskrifter i villkoren ska följas av försäkringstagare, anställda, entreprenörer och uppdragstagare; brister kan minska eller utesluta ersättning."
+  detaljer: "Saknas. Ingen fullständig checklista kan skapas från brevet ensamt."
+  skyddsklass: "SI 01:2 Skyddsklass 1 anges i villkorsöversikten; klassens detaljkrav ej tillgängliga."
+skadeanmälan:
+  brev_sida1: "Snarast till trygghansa.se/skada eller 0771-111 110; skadejour även utanför kontorstid."
+  följebrev: "0771-111 700 eller trygghansa.se/skada"
+  polis: "Inbrott och rån ska dessutom alltid polisanmälas enligt brevet."
+  skadedjur: "nomor.se enligt respektive ställes saneringsmoment"
+villkorsöversikt:
+  -
+    kod: "A 1:5"
+    titel: "Villkorsinstruktion"
+    fulltext_mottagen: false
+    sida: 9
+  -
+    kod: "P 181:1"
+    titel: "Juristhjälpen"
+    fulltext_mottagen: false
+    sida: 9
+  -
+    kod: "B 1:25"
+    titel: "Fastighetsförsäkring"
+    fulltext_mottagen: false
+    sida: 9
+  -
+    kod: "P 1:11"
+    titel: "Bostadsrättsförsäkring"
+    fulltext_mottagen: false
+    sida: 9
+  -
+    kod: "P 3:9"
+    titel: "Rättsskyddsförsäkring"
+    fulltext_mottagen: false
+    sida: 9
+  -
+    kod: "P 7:12"
+    titel: "Tjänstereseförsäkring"
+    fulltext_mottagen: false
+    sida: 9
+  -
+    kod: "P 23:6"
+    titel: "Allriskförsäkring för byggnad"
+    fulltext_mottagen: false
+    sida: 9
+  -
+    kod: "P 42:4"
+    titel: "Byggherreförsäkring"
+    fulltext_mottagen: false
+    sida: 9
+  -
+    kod: "P 51:5"
+    titel: "Sanering mot skadedjur"
+    fulltext_mottagen: false
+    sida: 9
+  -
+    kod: "P 92:7"
+    titel: "Maskinförsäkring för byggnad"
+    fulltext_mottagen: false
+    sida: 9
+  -
+    kod: "P 130:13"
+    titel: "Ansvarsförsäkring"
+    fulltext_mottagen: false
+    sida: 9
+  -
+    kod: "P 182:1"
+    titel: "Allrisk- och Maskinförsäkring för teknik monterad utomhus"
+    fulltext_mottagen: false
+    sida: 9
+  -
+    kod: "SA 12:1"
+    titel: "Skadeståndsgaranti, fastighet"
+    fulltext_mottagen: false
+    sida: 9
+  -
+    kod: "SI 01:2"
+    titel: "Inbrottsskydd - Skyddsklass 1"
+    fulltext_mottagen: false
+    sida: 9
+  -
+    kod: "SM 12:2"
+    titel: "Värmekulvert vid fastighetsförsäkring"
+    fulltext_mottagen: false
+    sida: 9
+  -
+    kod: "SÖ 19:1"
+    titel: "Extrakostnadsskydd vid brand, fastighet"
+    fulltext_mottagen: false
+    sida: 9
+  -
+    kod: "SÖ 71:1"
+    titel: "Säkra BRF Plus"
+    fulltext_mottagen: false
+    sida: 9
+  -
+    kod: "A 2:23"
+    titel: "Allmänna avtalsbestämmelser och Definitioner"
+    fulltext_mottagen: false
+    sida: 9
+ytterligare_saknad_hänvisning: "Boendeförsäkring 2023-06-01 enligt sida 7"
+betalningsinformation:
+  källa: "Faktura 1369677 sida 2"
+  uppgift: "Säkra uppger att premiebetalning till försäkringsbolaget är gjord när Säkra vidarebefordrat den. Ofullständig totalbetalning anses ofullständig för både premie och arvode. Utebliven betalning är inte uppsägning."
+  betalning_verifierad: false
+förmedlarinformation:
+  dokument: "Förmedlarinformation 2026-10-01.pdf"
+  sidor: 5
+  avgränsning: "Allmän information om Säkra, inte fastighetsförsäkringens fullständiga villkor."
+  rådgivning: "Säkra anger att rådgivningen inte grundas på opartisk och personlig analys; ersättning kan erhållas från annan än kunden."
+  klagomål: "Förmedlare/chef eller Säkras klagomålsansvarige. Målsättning svar inom 14 dagar; konsumentvägledning/ARN gäller endast där konsumentförutsättningar är uppfyllda och antas inte automatiskt för föreningen."
+  ansvarsförsäkring: "W.R. Berkley Insurance AG svensk filial, enligt informationsbladet; 1564610 EUR per skada och 6258450 EUR totalt per år. Detta är Säkras ansvarsförsäkring, inte föreningens skadebelopp."
+  övrigt: "Informationsbladets pensions-, sparande- och generella ersättningsexempel är inte avtalade förmåner eller extra avgifter för föreningen."
+öppna_uppgifter:
+  - "Hämta alla 18 fullständiga villkor i rätt version och Boendeförsäkring 2023-06-01."
+  - "Fakturans betalning och Säkras vidarebetalning av premien är inte bekräftade."
+  - "Postadress/namn i brevets adressfält är äldre Riksbyggen-uppgifter; föreningens organisationsnummer stämmer. Ingen automatisk adressändring görs."
+källor:
+  - "K-FASTIGHETSFORS-2027-20261129"
+  - "K-FASTIGHETSFORS-GODKANNANDE-20261129"

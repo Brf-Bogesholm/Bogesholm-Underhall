@@ -1,0 +1,32 @@
+version: "1.0"
+försäkringar:
+  -
+    id: "FORS-FASTIGHET-TRYGGHANSA-2027"
+    typ: "Fastighetsförsäkring"
+    försäkringsnummer: "25-4192216-05"
+    produkt: "Säkra BRF Plus"
+    försäkringsgivare: "Trygg-Hansa Försäkring filial till Tryg Forsikring A/S"
+    organisationsnummer: "516403-8662"
+    förmedlare: "Säkra AB"
+    förmedlare_organisationsnummer: "556534-9270"
+    dokumentdatum: "2026-11-20"
+    period_från: "2027-01-01"
+    period_till: "2027-12-31"
+    status: "Försäkringsbrev utfärdat för kommande period; inte påbörjad vid registrering"
+    betalningsstatus: "Okänd"
+    betalningsdatum: null
+    premie: 114620
+    förmedlarersättning: 29123
+    fakturerat_totalbelopp: 143743
+    valuta: "SEK"
+    premiefaktura: "F-2026-SAKRA-1369677"
+    kostnadsprincip: "En faktura om 143743 kr. Premie och förmedlarersättning är delbelopp och summeras inte ovanpå fakturan."
+    försäkrade_fastigheter:
+      - "Bågen 1"
+      - "Bågen 2"
+    kollektiv_bostadsrättsförsäkring_lägenheter: 78
+    dokumentation: "forsakringar/fastighet-2027.yaml"
+    villkorsstatus: "18 hänvisade fullständiga villkor och Boendeförsäkring 2023-06-01 saknas; inget fullständigt villkorsarkiv ännu."
+    källor:
+      - "K-FASTIGHETSFORS-2027-20261129"
+      - "K-FASTIGHETSFORS-GODKANNANDE-20261129"
