@@ -1,0 +1,15 @@
+id: "K-FASTIGHETSFORS-VILLKOR-20261130"
+registrerad: "2026-11-30"
+försäkring: "FORS-FASTIGHET-TRYGGHANSA-2027"
+fil: "Säkra BRF Villkor samlade 2026-09.pdf"
+sha256: "fcf029d3b204032b92f439e50b7536877b6323afb99bd02d7e85e4afd517bc2b"
+sidor: 174
+tecken_fulltext: 406894
+beställaruppgifter:
+  - "Spara fulltexten och indexet med redovisade luckor och versionsskillnader."
+  - "Komplettering med saknade villkor och förtydliganden har begärts från försäkringsmäklaren."
+status: "Mäklarens svar inväntas; inget utskick gjort av agenten."
+original_publicerat: false
+fulltext_publicerad: true
+kontroll: "Samtliga 174 PDF-sidor har textuttag; varje sidtext bevarad. Separat layoututdrag för tabeller; originalets typografi återges inte helt."
+dokumentation: "forsakringar/2027/villkor/dokumentindex.json"

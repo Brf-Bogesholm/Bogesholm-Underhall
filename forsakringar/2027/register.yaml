@@ -26,7 +26,9 @@ försäkringar:
       - "Bågen 2"
     kollektiv_bostadsrättsförsäkring_lägenheter: 78
     dokumentation: "forsakringar/fastighet-2027.yaml"
-    villkorsstatus: "18 hänvisade fullständiga villkor och Boendeförsäkring 2023-06-01 saknas; inget fullständigt villkorsarkiv ännu."
+    villkorsstatus: "174-sidig samling mottagen. 14 exakt matchande villkorsversioner, 2 andra versioner och 2 saknade listade villkor; Boendeförsäkring 2023-06-01 saknas. Komplettering/förtydligande begärt av beställaren från mäklaren; svar inväntas."
     källor:
       - "K-FASTIGHETSFORS-2027-20261129"
       - "K-FASTIGHETSFORS-GODKANNANDE-20261129"
+      - "K-FASTIGHETSFORS-VILLKOR-20261130"
+    villkorsindex: "forsakringar/2027/villkor/dokumentindex.json"

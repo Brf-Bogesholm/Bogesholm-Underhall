@@ -1,0 +1,193 @@
+{
+  "status": "Registrerat efter beställarens godkännande 2026-11-30; komplettering från mäklaren inväntas",
+  "datum": "2026-11-30",
+  "försäkring": "FORS-FASTIGHET-TRYGGHANSA-2027",
+  "källfil": "Säkra BRF Villkor samlade 2026-09.pdf",
+  "sha256": "fcf029d3b204032b92f439e50b7536877b6323afb99bd02d7e85e4afd517bc2b",
+  "sidor": 174,
+  "tecken_fulltext": 406894,
+  "textuttag": "pdfplumber extract_text, layout=False. Separat pypdf-layoututdrag behåller tabellkolumner bättre. Ingen manuell omskrivning av källtext.",
+  "originalets_layout": "Kursivering, gråmarkering av undantag, typsnitt och sidlayout återges inte fullt i textfiler; vid exakt villkorstolkning kontrolleras PDF-sidan.",
+  "samlingens_titelgiltighet": "Framsidan anger Gäller från 1 januari 2026, filnamnet 2026-09. Enskilda villkors version/datum kontrolleras separat.",
+  "sektioner": [
+    {
+      "kod_i_faktiskt_dokument": "A 1:5",
+      "titel": "Villkorsinstruktion",
+      "pdf_sida_från": 3,
+      "pdf_sida_till": 3,
+      "tryckta_sidnummer": "Se sidfot i fulltexten; PDF-sidor är samlingens löpande sidnummer."
+    },
+    {
+      "kod_i_faktiskt_dokument": "P 181:1",
+      "titel": "Juristhjälpen",
+      "pdf_sida_från": 4,
+      "pdf_sida_till": 10,
+      "tryckta_sidnummer": "Se sidfot i fulltexten; PDF-sidor är samlingens löpande sidnummer."
+    },
+    {
+      "kod_i_faktiskt_dokument": "B 1:25",
+      "titel": "Fastighetsförsäkring",
+      "pdf_sida_från": 11,
+      "pdf_sida_till": 46,
+      "tryckta_sidnummer": "Se sidfot i fulltexten; PDF-sidor är samlingens löpande sidnummer."
+    },
+    {
+      "kod_i_faktiskt_dokument": "P 1:11",
+      "titel": "Bostadsrättsförsäkring",
+      "pdf_sida_från": 47,
+      "pdf_sida_till": 53,
+      "tryckta_sidnummer": "Se sidfot i fulltexten; PDF-sidor är samlingens löpande sidnummer."
+    },
+    {
+      "kod_i_faktiskt_dokument": "P 3:9",
+      "titel": "Rättsskyddsförsäkring",
+      "pdf_sida_från": 54,
+      "pdf_sida_till": 61,
+      "tryckta_sidnummer": "Se sidfot i fulltexten; PDF-sidor är samlingens löpande sidnummer."
+    },
+    {
+      "kod_i_faktiskt_dokument": "P 7:12",
+      "titel": "Tjänstereseförsäkring",
+      "pdf_sida_från": 62,
+      "pdf_sida_till": 97,
+      "tryckta_sidnummer": "Se sidfot i fulltexten; PDF-sidor är samlingens löpande sidnummer."
+    },
+    {
+      "kod_i_faktiskt_dokument": "P 23:6",
+      "titel": "Allriskförsäkring för byggnad",
+      "pdf_sida_från": 98,
+      "pdf_sida_till": 102,
+      "tryckta_sidnummer": "Se sidfot i fulltexten; PDF-sidor är samlingens löpande sidnummer."
+    },
+    {
+      "kod_i_faktiskt_dokument": "P 28:4",
+      "titel": "Husbock och andra träskadeinsekter",
+      "pdf_sida_från": 103,
+      "pdf_sida_till": 106,
+      "tryckta_sidnummer": "Se sidfot i fulltexten; PDF-sidor är samlingens löpande sidnummer.",
+      "avgränsning": "Finns i samlingen men inte som separat villkor i föreningens försäkringsbrevs villkorsöversikt. Förekomst bevisar inte att ett separat moment tecknats."
+    },
+    {
+      "kod_i_faktiskt_dokument": "P 51:4",
+      "titel": "Sanering mot skadedjur, bostadsohyra",
+      "pdf_sida_från": 107,
+      "pdf_sida_till": 110,
+      "tryckta_sidnummer": "Se sidfot i fulltexten; PDF-sidor är samlingens löpande sidnummer.",
+      "avvikelse": "Samlingens innehållsförteckning och försäkringsbrevet anger P 51:5; den faktiska försättssidan säger version 4. Texten anger Rentokil medan försäkringsbrevet anger Nomor. Förmedlarbekräftelse inväntas."
+    },
+    {
+      "kod_i_faktiskt_dokument": "P 92:7",
+      "titel": "Maskinförsäkring för byggnad",
+      "pdf_sida_från": 111,
+      "pdf_sida_till": 115,
+      "tryckta_sidnummer": "Se sidfot i fulltexten; PDF-sidor är samlingens löpande sidnummer."
+    },
+    {
+      "kod_i_faktiskt_dokument": "P 130:13",
+      "titel": "Ansvarsförsäkring",
+      "pdf_sida_från": 116,
+      "pdf_sida_till": 130,
+      "tryckta_sidnummer": "Se sidfot i fulltexten; PDF-sidor är samlingens löpande sidnummer."
+    },
+    {
+      "kod_i_faktiskt_dokument": "SA 12:1",
+      "titel": "Skadeståndsgaranti, fastighet",
+      "pdf_sida_från": 131,
+      "pdf_sida_till": 131,
+      "tryckta_sidnummer": "Se sidfot i fulltexten; PDF-sidor är samlingens löpande sidnummer."
+    },
+    {
+      "kod_i_faktiskt_dokument": "SI 01:2",
+      "titel": "Inbrottsskydd - Skyddsklass 1",
+      "pdf_sida_från": 132,
+      "pdf_sida_till": 135,
+      "tryckta_sidnummer": "Se sidfot i fulltexten; PDF-sidor är samlingens löpande sidnummer."
+    },
+    {
+      "kod_i_faktiskt_dokument": "SM 12:2",
+      "titel": "Värmekulvert vid fastighetsförsäkring",
+      "pdf_sida_från": 136,
+      "pdf_sida_till": 136,
+      "tryckta_sidnummer": "Se sidfot i fulltexten; PDF-sidor är samlingens löpande sidnummer."
+    },
+    {
+      "kod_i_faktiskt_dokument": "SÖ 19:1",
+      "titel": "Extrakostnadsskydd vid brand, fastighet",
+      "pdf_sida_från": 137,
+      "pdf_sida_till": 137,
+      "tryckta_sidnummer": "Se sidfot i fulltexten; PDF-sidor är samlingens löpande sidnummer."
+    },
+    {
+      "kod_i_faktiskt_dokument": "SÖ 72:1",
+      "titel": "Säkra BRF Bas",
+      "pdf_sida_från": 138,
+      "pdf_sida_till": 140,
+      "tryckta_sidnummer": "Se sidfot i fulltexten; PDF-sidor är samlingens löpande sidnummer.",
+      "avgränsning": "Finns i samlingen men inte som separat villkor i föreningens försäkringsbrevs villkorsöversikt. Förekomst bevisar inte att ett separat moment tecknats."
+    },
+    {
+      "kod_i_faktiskt_dokument": "SÖ 71:1",
+      "titel": "Säkra BRF Plus",
+      "pdf_sida_från": 141,
+      "pdf_sida_till": 143,
+      "tryckta_sidnummer": "Se sidfot i fulltexten; PDF-sidor är samlingens löpande sidnummer."
+    },
+    {
+      "kod_i_faktiskt_dokument": "A 2:22",
+      "titel": "Allmänna avtalsbestämmelser och definitioner",
+      "pdf_sida_från": 144,
+      "pdf_sida_till": 174,
+      "tryckta_sidnummer": "Se sidfot i fulltexten; PDF-sidor är samlingens löpande sidnummer.",
+      "avvikelse": "Samlingens innehållsförteckning och försäkringsbrevet anger A 2:23; den faktiska försättssidan säger version 22."
+    }
+  ],
+  "öppna_villkor": [
+    {
+      "kod": "P 42:4",
+      "titel": "Byggherreförsäkring",
+      "status": "Inte funnet i samlingen"
+    },
+    {
+      "kod": "P 182:1",
+      "titel": "Allrisk- och maskinförsäkring för teknik monterad utomhus",
+      "status": "Inte funnet i samlingen"
+    },
+    {
+      "kod": "P 51:5",
+      "titel": "Sanering mot skadedjur",
+      "status": "Annan faktisk version P 51:4 levererad"
+    },
+    {
+      "kod": "A 2:23",
+      "titel": "Allmänna avtalsbestämmelser och definitioner",
+      "status": "Annan faktisk version A 2:22 levererad"
+    },
+    {
+      "kod": "Boendeförsäkring 2023-06-01",
+      "titel": "Avsnitt som anges i kollektiv bostadsrättsförsäkring",
+      "status": "Inte funnet som fullständigt separat villkor i samlingen; P 1:11 och SÖ 71 hänvisar till Boendeförsäkringsvillkoret"
+    }
+  ],
+  "filer": [
+    {
+      "fil": "fulltext-med-tabellayout.txt",
+      "sha256": "2056ed368b523f0daf826204979cd9f075bb25bedba5efabc2ad6c2d5bff18a1"
+    },
+    {
+      "fil": "fulltext.txt",
+      "sha256": "a100a80c30af2061780d04df6e96af58a52294b8fa26dbc639b80323386556ff"
+    },
+    {
+      "fil": "sidor.json",
+      "sha256": "e841e5e81f989f02276ebe6670be2e37bda13c89e82bede700f0b1ffe4288125"
+    }
+  ],
+  "kontroll": {
+    "sidor_med_text": 174,
+    "tomma_sidor": 0,
+    "ersättningstecken": 0,
+    "sidreferenser": "1-baserade PDF-sidor, oberoende av varje villkors interna sidnumrering",
+    "ingen_ändring_av_försäkringsskydd": true
+  },
+  "beställaruppgift": "Beställaren har begärt saknade villkor och förtydliganden av övriga synpunkter från försäkringsmäklaren. Svar ännu inte mottaget här."
+}
