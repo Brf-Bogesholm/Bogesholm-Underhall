@@ -185,3 +185,7 @@ Strukturen ska byggas stegvis.
 Vi ska först fastställa vilka objekt som faktiskt finns och hur de hänger ihop. Därefter fylls historik, tekniska uppgifter och dokumentation på.
 
 Strukturen ska kunna utvecklas över tid utan att befintlig historik behöver göras om.
+
+## Föreningshistorik
+
+[Händelser i föreningen](foreningshistorik/README.md) – bland annat bekräftade administrativa avgiftskorrigeringar och hänvisningar till tekniska händelser.

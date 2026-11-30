@@ -1,0 +1,26 @@
+id: "K-BLANDAD-HISTORIK-20261130"
+registrerad: "2026-11-30"
+beställarbekräftelse:
+  id: "K-HISTORIK-BEKRAFTELSE-20261130"
+  uppgifter:
+    - "Aviserat ventilarbete den 10 januari genomfördes."
+    - "Korrigering av avgifter 2025–2026 genomfördes."
+    - "Claes Jönssons fakturor ska inte registreras i denna genomgång."
+dokument:
+  -
+    arkiv: "Vattenläcka 2024-10-07.zip"
+    fil: "varmvattenavstängning/Information vattenavstängning.docx"
+    sha256: "f59e1e53946f21157063fb99558b5104931cbc753c5eacc600e480f376f25863"
+  -
+    arkiv: "Bengtssons trädgård.zip"
+    fil: "Avisering av hyra 2025/Korrigering av Årsavgift 2025-2026.docx"
+    sha256: "8d078149d5bb1e543adb80c992ca5bd1249ffbdd8fb7c86c9124b4d0d76aa4f5"
+registrerade_händelser:
+  - "HIST-VENTILARBETE-20250110"
+  - "HIST-AVGIFTSKORRIGERING-2025-2026"
+registrerade_åtgärder:
+  - "A-PANNRUM-VENTILER-20250110"
+undantaget: "Samtliga Claes Jönsson-fakturor i arkivet lämnas utan registrering enligt beställaren."
+övrigt_material: "Tidigare föreslagna händelser och återstående kompletteringsfrågor är inte registrerade i denna omgång. Ingen bekräftelse av genomförda sociala aktiviteter eller reservkraftsinstallation härleds."
+original_publicerade: false
+personuppgifter_publicerade: false

@@ -1,0 +1,29 @@
+version: "1.0"
+händelser:
+  -
+    id: "HIST-VENTILARBETE-20250110"
+    datum: "2025-01-10"
+    typ: "Teknisk händelse"
+    rubrik: "Ventilarbete i pannrummet med aviserad varmvattenavstängning"
+    åtgärd: "A-PANNRUM-VENTILER-20250110"
+    status: "Genomförd enligt beställaren"
+    kostnadsprincip: "Hänvisning till åtgärdsregistret, ingen separat kostnad eller extra utförande."
+    källor:
+      - "K-BLANDAD-HISTORIK-20261130"
+      - "K-HISTORIK-BEKRAFTELSE-20261130"
+  -
+    id: "HIST-AVGIFTSKORRIGERING-2025-2026"
+    typ: "Administrativ avgiftskorrigering"
+    avser_perioder:
+      - "2025"
+      - "2026"
+    rubrik: "Korrigering av felaktigt debiterade avgifter 2025–2026"
+    bakgrund: "Underlaget beskriver feldebiteringar av årsavgift och poster för garage/p-plats och förråd, främst oktober–december 2025, samt följdkorrigeringar av års- och värmeavgift under 2026."
+    status: "Korrigeringarna genomförda enligt beställaren"
+    genomförandedatum: null
+    bekräftelsedatum: "2026-11-30"
+    princip_enligt_underlag: "Kostnader för garage/p-plats och förråd skulle fördelas enligt respektive lägenhets andelstal. Individuellt beräknade belopp skulle krediteras på avi."
+    avgränsning: "Historisk beskrivning av rättningsärendet, inte en ny avgiftsberäkning eller verifiering av att varje kalkylbladsvärde är korrekt. Inga personliga belopp, namn, kontouppgifter eller nya bokföringsposter registreras. Beställarens genomförandebekräftelse är inte en individuell avstämning mot samtliga avier."
+    källor:
+      - "K-BLANDAD-HISTORIK-20261130"
+      - "K-HISTORIK-BEKRAFTELSE-20261130"

@@ -557,3 +557,23 @@ version: "1.0"
     källor:
       - "K-THUVESSONS-VINTER-20261123"
       - "K-THUVESSONS-BEKRAFTELSE-20261123"
+  -
+    id: "A-PANNRUM-VENTILER-20250110"
+    datum: "2025-01-10"
+    datumkälla: "K-HISTORIK-BEKRAFTELSE-20261130"
+    datumkommentar: "Boendeinformationen anger fredag 10 januari utan årtal. År 2025 enligt arkivsammanhang och föregående fråga om 10 januari 2025; beställaren bekräftar att det aviserade arbetet genomfördes."
+    åtgärd: "Installation av magnetventil och manuell avstängningsventil i pannrummet."
+    objekt:
+      - "U-PANNRUM-69"
+    placering: "Pannrummet, Högalidsvägen 69"
+    syfte: "Förbättra möjligheten till framtida styrning av värmesystemet."
+    status: "Genomförd enligt beställaren"
+    utförare: null
+    faktura: null
+    kostnad: null
+    modeller_och_serienummer: null
+    aviserad_påverkan: "Varmvattnet aviserades avstängt kl. 08–11; kallvatten skulle vara tillgängligt. Faktisk avstängningslängd inte dokumenterad."
+    avgränsning: "Ingen säker fysisk krets-/tankkoppling eller koppling till BAS2:s namngivna magnetventiler fastställs från denna information."
+    källor:
+      - "K-BLANDAD-HISTORIK-20261130"
+      - "K-HISTORIK-BEKRAFTELSE-20261130"
