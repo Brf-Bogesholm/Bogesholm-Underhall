@@ -27,3 +27,62 @@ händelser:
     källor:
       - "K-BLANDAD-HISTORIK-20261130"
       - "K-HISTORIK-BEKRAFTELSE-20261130"
+  -
+    id: "HIST-KRAFTSKIVA-20240907"
+    typ: "Social aktivitet"
+    rubrik: "Kräftskiva"
+    datum: "2024-09-07"
+    tid_enligt_inbjudan: "18.00"
+    plats: "Tältet bakom föreningslokalen, Högalidsvägen 69"
+    status: "Genomförd enligt beställaren"
+    upplägg: "Välkomstdrink och mingel. Deltagarna tog själva med mat och dryck; föreningen erbjöd bröd/smör, kaffe/te och snacks enligt inbjudan."
+    deltagarantal: null
+    kommentar: "Anmälningar är inte verifierad faktisk närvaro. Inga namn eller kontaktuppgifter från deltagarunderlaget publiceras."
+    källor:
+      - "K-FORENINGSHISTORIK-SOCIALT-20261130"
+      - "K-SOCIALT-TRADGARD-BEKRAFTELSE-20261130"
+  -
+    id: "HIST-JULFIKA-1DEC-OKANT-AR"
+    typ: "Social aktivitet och brandskyddsinformation"
+    rubrik: "Julfika med utdelning av brandvarnarbatterier"
+    datum: null
+    datum_enligt_inbjudan: "Söndag 1 december kl. 15.00, årtal saknas"
+    år: null
+    årkommentar: "2024 är möjligt utifrån kalender och kvittots inköpsdatum 2024-11-27; handskriven kvittoanteckning anger 1/12-2025. Beställaren har bekräftat genomförande men inte årtal. Inget år fastställs genom gissning."
+    plats: "Föreningslokalen, Högalidsvägen 69"
+    status: "Genomförd enligt beställaren"
+    upplägg: "Glögg, pepparkakor och lussebullar; utdelning av batterier och erbjudande om kostnadsfritt byte av trasiga brandvarnare enligt inbjudan."
+    deltagarantal: null
+    kommentar: "Inbjudans batteribytesråd är historisk information, inte en ny generell underhållsregel. Kvittot används endast som dateringsreferens; ingen kostnad registreras här."
+    källor:
+      - "K-FORENINGSHISTORIK-SOCIALT-20261130"
+      - "K-SOCIALT-TRADGARD-BEKRAFTELSE-20261130"
+  -
+    id: "HIST-ADVENTSMINGEL-30NOV-OKANT-AR"
+    typ: "Social aktivitet och brandskyddsinformation"
+    rubrik: "Adventsmingel"
+    datum: null
+    datum_enligt_inbjudan: "Söndag 30 november kl. 15.00, årtal saknas"
+    år: null
+    årkommentar: "2025 är möjligt utifrån kalender och arkivsammanhang men inte uttryckligen bekräftat. Året lämnas okänt."
+    plats: "Föreningslokalen, Högalidsvägen 69"
+    status: "Genomförd enligt beställaren"
+    upplägg: "Glögg/kaffe, lussekatter och pepparkakor samt utdelning av brandvarnarbatterier."
+    deltagarantal: null
+    källor:
+      - "K-FORENINGSHISTORIK-SOCIALT-20261130"
+      - "K-SOCIALT-TRADGARD-BEKRAFTELSE-20261130"
+  -
+    id: "HIST-HLR-KURS-OKANT-DATUM"
+    typ: "Utbildning"
+    rubrik: "HLR-kurs"
+    datum: null
+    år: null
+    status: "Genomförd enligt beställaren"
+    planering: "Deltagarlistan innehåller 13 namn; den visar planering och inte faktisk närvaro."
+    närvaro_enligt_beställaren: "Inte mer än hälften av antalet planerade deltagare kom."
+    faktiskt_deltagarantal: null
+    kommentar: "Ingen avrundning till ett exakt antal deltagare. Uppgiften om högst hälften får inte ersättas med 13 närvarande eller att exakt hälften deltog. Inga deltagarnamn eller kontaktuppgifter registreras."
+    källor:
+      - "K-FORENINGSHISTORIK-SOCIALT-20261130"
+      - "K-SOCIALT-TRADGARD-BEKRAFTELSE-20261130"

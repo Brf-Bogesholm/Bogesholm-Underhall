@@ -29,3 +29,7 @@ Inga fakturakostnader har lagts till vid denna dokumentregistrering. Redan regis
 ## Bekräftat ej genomförd renovering
 
 För 61A har beställaren 2026-10-30 bekräftat att ingen ansökan har inkommit och ingen renovering genomförts. Besiktningen från 2024 finns kvar som historik. 61A ska inte ingå bland mottagare av påminnelse om slutdokumentation.
+
+## Brev om trädgårdsskötsel
+
+[Minimal historik över breven](tradgard-brev.yaml) anger endast mottagande lägenhet och år. Elva lägenheter fick brev 2024. Inga personnamn, brevtexter, bristbeskrivningar eller aktuella tillsynsbedömningar ingår. Källornas kontrollsummor och PDF-sidkoppling finns i importloggen för 2026-11-30.

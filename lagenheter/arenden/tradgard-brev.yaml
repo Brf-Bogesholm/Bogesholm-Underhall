@@ -1,0 +1,50 @@
+version: "1.0"
+avgränsning: "Endast mottagande lägenhet och år för brev om trädgårdsskötsel registreras enligt beställaren. Inga personnamn, brevtexter, påstådda brister eller bedömningar av nuvarande skick sparas. Word-brevet till 75D överlappar PDF-samlingen och räknas inte som ett extra brev."
+brev:
+  -
+    lägenhet: "L-118-1-0077"
+    adress: "51B"
+    år: 2024
+  -
+    lägenhet: "L-118-1-0050"
+    adress: "61A"
+    år: 2024
+  -
+    lägenhet: "L-118-1-0054"
+    adress: "59F"
+    år: 2024
+  -
+    lägenhet: "L-118-1-0048"
+    adress: "63B"
+    år: 2024
+  -
+    lägenhet: "L-118-1-0044"
+    adress: "63F"
+    år: 2024
+  -
+    lägenhet: "L-118-1-0032"
+    adress: "65D"
+    år: 2024
+  -
+    lägenhet: "L-118-1-0031"
+    adress: "65E"
+    år: 2024
+  -
+    lägenhet: "L-118-1-0038"
+    adress: "67C"
+    år: 2024
+  -
+    lägenhet: "L-118-1-0028"
+    adress: "73C"
+    år: 2024
+  -
+    lägenhet: "L-118-1-0022"
+    adress: "75D"
+    år: 2024
+  -
+    lägenhet: "L-118-1-0011"
+    adress: "77A"
+    år: 2024
+källor:
+  - "K-FORENINGSHISTORIK-SOCIALT-20261130"
+  - "K-SOCIALT-TRADGARD-BEKRAFTELSE-20261130"
