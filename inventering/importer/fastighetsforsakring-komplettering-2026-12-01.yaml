@@ -1,0 +1,35 @@
+id: "K-FASTIGHETSFORS-KOMPLETTERING-20261201"
+registrerad: "2026-12-01"
+försäkring: "FORS-FASTIGHET-TRYGGHANSA-2027"
+uppdrag: "Komplettera tidigare beställd fulltextdokumentation med de nu levererade dokumenten."
+dokument:
+  -
+    fil: "Boendeförsäkring 2023-06-01.pdf"
+    sha256: "4c1726d7112934902ddd7d3d52eb3f489277ee7817596ee9a36366c5cf5638a9"
+    kod: "Boendeförsäkring 2023-06-01"
+    sidor: 93
+    villkorsdatum: "2023-06-01"
+    status: "Matchar försäkringsbrevets hänvisning"
+  -
+    fil: "Produktvillkor – Allrisk & Maskinförsäkring för teknik monterad utomhus P182.1.pdf"
+    sha256: "89a9fde8951b9ffc48d591f886b5392343e5e92b6960b72a7aa8a3a9ad63a8e5"
+    kod: "P 182:1"
+    sidor: 8
+    villkorsdatum: "2025-10-01"
+    status: "Matchar försäkringsbrevets hänvisning"
+  -
+    fil: "Produktansvar Byggherreansvarsförsäkring P42,5.pdf"
+    sha256: "f322b33c814f80982aeb1bb4d7c98563107f0c7337a7104e5a688c989b84b74f"
+    kod: "P 42:5"
+    sidor: 4
+    villkorsdatum: "2027-01-01"
+    status: "Annan version än försäkringsbrevets P 42:4; inväntar bekräftelse"
+fulltextindex: "forsakringar/2027/villkor/komplettering-2026-12-01/dokumentindex.json"
+kontroll:
+  dokument: 3
+  sidor: 105
+  totalt_källsidor_med_tidigare_samling: 279
+  rätt_kod_eller_datum: 2
+  annan_version: 1
+original_publicerade: false
+ingen_ändring_av_försäkringsskydd: true

@@ -1,0 +1,580 @@
+{
+  "källa": "K-FASTIGHETSFORS-KOMPLETTERING-20261201",
+  "registrerad": "2026-12-01",
+  "dokument": [
+    {
+      "kod": "Boendeförsäkring 2023-06-01",
+      "källfil": "Boendeförsäkring 2023-06-01.pdf",
+      "sha256_original": "4c1726d7112934902ddd7d3d52eb3f489277ee7817596ee9a36366c5cf5638a9",
+      "pdf_sidor": 93,
+      "villkorsdatum": "2023-06-01",
+      "texttecken": 163825,
+      "filer": [
+        {
+          "fil": "boendeforsakring-2023-06-01.txt",
+          "sha256": "af9bb99a2a0c975eabcdd702bb8da1d76072713d1cb849672e228dbf84071e34"
+        },
+        {
+          "fil": "boendeforsakring-2023-06-01-tabellayout.txt",
+          "sha256": "f3439defc7e51710d43850921220ab28325b3bd50b44e0d6bd5b6a794b7832a8"
+        },
+        {
+          "fil": "boendeforsakring-2023-06-01-sidor.json",
+          "sha256": "0eb44708cf80d429761bd2d7e15f75663cb84bfca6e1d10d36dcd4b2fbb01172"
+        }
+      ],
+      "sidreferenser": "PDF-sidor börjar på 1 inom detta dokument; inte fortsättning på den tidigare 174-sidiga samlingen.",
+      "status": "Matchar försäkringsbrevets hänvisning",
+      "rubrikindex": [
+        {
+          "pdf_sida": 3,
+          "rubrik": "A. DIN FÖRSÄKRINGS GILTIGHET 5"
+        },
+        {
+          "pdf_sida": 3,
+          "rubrik": "B. GRUNDSKYDDET 7"
+        },
+        {
+          "pdf_sida": 3,
+          "rubrik": "C. EGENDOMSSKYDD 11"
+        },
+        {
+          "pdf_sida": 3,
+          "rubrik": "D. PERSONLIGT SKYDD 32"
+        },
+        {
+          "pdf_sida": 3,
+          "rubrik": "E. VALFRIA TILLÄGG 57"
+        },
+        {
+          "pdf_sida": 4,
+          "rubrik": "F. ERSÄTTNINGS- OCH VÄRDERINGSREGLER 69"
+        },
+        {
+          "pdf_sida": 4,
+          "rubrik": "G. FÖRSÄKRINGSREGLER 78"
+        },
+        {
+          "pdf_sida": 5,
+          "rubrik": "A. Din försäkrings giltighet | 5"
+        },
+        {
+          "pdf_sida": 5,
+          "rubrik": "A. DIN FÖRSÄKRINGS GILTIGHET"
+        },
+        {
+          "pdf_sida": 5,
+          "rubrik": "D. Personligt skydd och Reseförsäkring."
+        },
+        {
+          "pdf_sida": 7,
+          "rubrik": "B. Grundskyddet | 7"
+        },
+        {
+          "pdf_sida": 7,
+          "rubrik": "B. GRUNDSKYDDET"
+        },
+        {
+          "pdf_sida": 9,
+          "rubrik": "B. Grundskyddet | 9"
+        },
+        {
+          "pdf_sida": 11,
+          "rubrik": "C. Egendomsskydd | 11"
+        },
+        {
+          "pdf_sida": 11,
+          "rubrik": "C. EGENDOMSSKYDD"
+        },
+        {
+          "pdf_sida": 13,
+          "rubrik": "C. Egendomsskydd | 13"
+        },
+        {
+          "pdf_sida": 15,
+          "rubrik": "C. Egendomsskydd | 15"
+        },
+        {
+          "pdf_sida": 17,
+          "rubrik": "C. Egendomsskydd | 17"
+        },
+        {
+          "pdf_sida": 19,
+          "rubrik": "C. Egendomsskydd | 19"
+        },
+        {
+          "pdf_sida": 21,
+          "rubrik": "C. Egendomsskydd | 21"
+        },
+        {
+          "pdf_sida": 23,
+          "rubrik": "C. Egendomsskydd | 23"
+        },
+        {
+          "pdf_sida": 25,
+          "rubrik": "C. Egendomsskydd | 25"
+        },
+        {
+          "pdf_sida": 27,
+          "rubrik": "C. Egendomsskydd | 27"
+        },
+        {
+          "pdf_sida": 29,
+          "rubrik": "C. Egendomsskydd | 29"
+        },
+        {
+          "pdf_sida": 31,
+          "rubrik": "C. Egendomsskydd | 31"
+        },
+        {
+          "pdf_sida": 32,
+          "rubrik": "D. PERSONLIGT SKYDD"
+        },
+        {
+          "pdf_sida": 33,
+          "rubrik": "D. Personligt skydd | 33"
+        },
+        {
+          "pdf_sida": 35,
+          "rubrik": "D. Personligt skydd | 35"
+        },
+        {
+          "pdf_sida": 37,
+          "rubrik": "D. Personligt skydd | 37"
+        },
+        {
+          "pdf_sida": 39,
+          "rubrik": "D. Personligt skydd | 39"
+        },
+        {
+          "pdf_sida": 41,
+          "rubrik": "D. Personligt skydd | 41"
+        },
+        {
+          "pdf_sida": 43,
+          "rubrik": "D. Personligt skydd | 43"
+        },
+        {
+          "pdf_sida": 45,
+          "rubrik": "D. Personligt skydd | 45"
+        },
+        {
+          "pdf_sida": 47,
+          "rubrik": "D. Personligt skydd | 47"
+        },
+        {
+          "pdf_sida": 49,
+          "rubrik": "D. Personligt skydd | 49"
+        },
+        {
+          "pdf_sida": 49,
+          "rubrik": "1 Vem försäkringen gäller för"
+        },
+        {
+          "pdf_sida": 50,
+          "rubrik": "2 Tvister"
+        },
+        {
+          "pdf_sida": 50,
+          "rubrik": "2.1 Vilka tvister försäkringen gäller för"
+        },
+        {
+          "pdf_sida": 51,
+          "rubrik": "D. Personligt skydd | 51"
+        },
+        {
+          "pdf_sida": 51,
+          "rubrik": "2.2 Vilka tvister försäkringen inte gäller för"
+        },
+        {
+          "pdf_sida": 53,
+          "rubrik": "D. Personligt skydd | 53"
+        },
+        {
+          "pdf_sida": 53,
+          "rubrik": "3 Ombud"
+        },
+        {
+          "pdf_sida": 53,
+          "rubrik": "4 Ersättning av kostnader"
+        },
+        {
+          "pdf_sida": 53,
+          "rubrik": "4.1 Vilka kostnader som försäkringen ersätter"
+        },
+        {
+          "pdf_sida": 54,
+          "rubrik": "4.3 Vilka kostnader som försäkringen inte ersätter"
+        },
+        {
+          "pdf_sida": 55,
+          "rubrik": "D. Personligt skydd | 55"
+        },
+        {
+          "pdf_sida": 55,
+          "rubrik": "5 När du ska ha haft försäkring för att få rättsskydd"
+        },
+        {
+          "pdf_sida": 55,
+          "rubrik": "5.1 Huvudregel"
+        },
+        {
+          "pdf_sida": 55,
+          "rubrik": "5.2 Om du inte haft försäkring i två år"
+        },
+        {
+          "pdf_sida": 55,
+          "rubrik": "5.3 Om din försäkring upphört"
+        },
+        {
+          "pdf_sida": 55,
+          "rubrik": "6 Var försäkringen gäller"
+        },
+        {
+          "pdf_sida": 56,
+          "rubrik": "7 Särskild självrisk och högsta ersättningsbelopp"
+        },
+        {
+          "pdf_sida": 57,
+          "rubrik": "E. Valfria tillägg | 57"
+        },
+        {
+          "pdf_sida": 57,
+          "rubrik": "E. VALFRIA TILLÄGG"
+        },
+        {
+          "pdf_sida": 57,
+          "rubrik": "A. Din försäkrings giltighet, B. Grundskyddet, C. Egendomsskyddet och D. Personligt skydd ,"
+        },
+        {
+          "pdf_sida": 59,
+          "rubrik": "E. Valfria tillägg | 59"
+        },
+        {
+          "pdf_sida": 61,
+          "rubrik": "E. Valfria tillägg | 61"
+        },
+        {
+          "pdf_sida": 63,
+          "rubrik": "E. Valfria tillägg | 63"
+        },
+        {
+          "pdf_sida": 65,
+          "rubrik": "E. Valfria tillägg | 65"
+        },
+        {
+          "pdf_sida": 67,
+          "rubrik": "E. Valfria tillägg | 67"
+        },
+        {
+          "pdf_sida": 69,
+          "rubrik": "F. Ersättnings‑ och värderingsregler | 69"
+        },
+        {
+          "pdf_sida": 69,
+          "rubrik": "F. ERSÄTTNINGS-"
+        },
+        {
+          "pdf_sida": 71,
+          "rubrik": "F. Ersättnings‑ och värderingsregler | 71"
+        },
+        {
+          "pdf_sida": 73,
+          "rubrik": "F. Ersättnings‑ och värderingsregler | 73"
+        },
+        {
+          "pdf_sida": 75,
+          "rubrik": "F. Ersättnings‑ och värderingsregler | 75"
+        },
+        {
+          "pdf_sida": 77,
+          "rubrik": "F. Ersättnings‑ och värderingsregler | 77"
+        },
+        {
+          "pdf_sida": 78,
+          "rubrik": "G. FÖRSÄKRINGSREGLER"
+        },
+        {
+          "pdf_sida": 79,
+          "rubrik": "G. Försäkringsregler | 79"
+        },
+        {
+          "pdf_sida": 81,
+          "rubrik": "G. Försäkringsregler | 81"
+        },
+        {
+          "pdf_sida": 83,
+          "rubrik": "G. Försäkringsregler | 83"
+        },
+        {
+          "pdf_sida": 85,
+          "rubrik": "G. Försäkringsregler | 85"
+        },
+        {
+          "pdf_sida": 87,
+          "rubrik": "G. Försäkringsregler | 87"
+        },
+        {
+          "pdf_sida": 89,
+          "rubrik": "G. Försäkringsregler | 89"
+        }
+      ],
+      "avgränsning": "Hela allmänna Boendeförsäkringen bevaras som källa. Föreningens kollektiva bostadsrättstillägg innebär inte att alla personliga hemförsäkrings-/reseförmåner eller valfria tillägg i dokumentet är tecknade. Läs avsnitten i tillämpliga delar enligt försäkringsbrevet.",
+      "layoututtag": "Även roterad text inkluderad; läsordningen kan avvika. Sidvis primärtext finns separat."
+    },
+    {
+      "kod": "P 182:1",
+      "källfil": "Produktvillkor – Allrisk & Maskinförsäkring för teknik monterad utomhus P182.1.pdf",
+      "sha256_original": "89a9fde8951b9ffc48d591f886b5392343e5e92b6960b72a7aa8a3a9ad63a8e5",
+      "pdf_sidor": 8,
+      "villkorsdatum": "2025-10-01",
+      "texttecken": 16556,
+      "filer": [
+        {
+          "fil": "p182-1.txt",
+          "sha256": "05468efbf64668fb4c1c6dec24065f9fb206e1dc99b18405a0721a620854f63c"
+        },
+        {
+          "fil": "p182-1-tabellayout.txt",
+          "sha256": "e4fb628fb95f4eb3b423c4b99bca0320e1e528607d453d0b459648a5484b92d8"
+        },
+        {
+          "fil": "p182-1-sidor.json",
+          "sha256": "31caa7bebb6f53da2c6d08ef0977c380a1df7c838d32a47b57e394ad11afddb4"
+        }
+      ],
+      "sidreferenser": "PDF-sidor börjar på 1 inom detta dokument; inte fortsättning på den tidigare 174-sidiga samlingen.",
+      "status": "Matchar försäkringsbrevets hänvisning",
+      "rubrikindex": [
+        {
+          "pdf_sida": 2,
+          "rubrik": "1 ALLRISKFÖRSÄKRING FÖR TEKNIK 1.5 FÖRSÄKRAD EGENDOM OCH"
+        },
+        {
+          "pdf_sida": 2,
+          "rubrik": "1.6 SJÄLVRISK .............................................. 4"
+        },
+        {
+          "pdf_sida": 2,
+          "rubrik": "1.1 VEM FÖRSÄKRINGEN GÄLLER FÖR ............. 3"
+        },
+        {
+          "pdf_sida": 2,
+          "rubrik": "1.7.8 Allriskförsäkring .................................... 4"
+        },
+        {
+          "pdf_sida": 2,
+          "rubrik": "1.1.1 Försäkringstagaren ............................... 3"
+        },
+        {
+          "pdf_sida": 2,
+          "rubrik": "1.7.8.1 Undantag ............................................ 4"
+        },
+        {
+          "pdf_sida": 2,
+          "rubrik": "1.1.2 Annan än försäkringstagaren ................ 3"
+        },
+        {
+          "pdf_sida": 2,
+          "rubrik": "1.7.10 MASKINFÖRSÄKRING (INRE ORSAK) ......... 6"
+        },
+        {
+          "pdf_sida": 2,
+          "rubrik": "1.2 NÄR FÖRSÄKRINGEN GÄLLER .................... 3"
+        },
+        {
+          "pdf_sida": 2,
+          "rubrik": "1.10 SKADEVÄRDERINGSREGLER..................... 8"
+        },
+        {
+          "pdf_sida": 2,
+          "rubrik": "1.3 VAR FÖRSÄKRINGEN GÄLLER .................... 3"
+        },
+        {
+          "pdf_sida": 2,
+          "rubrik": "1.4 FÖRSÄKRAT INTRESSE ............................. 3"
+        },
+        {
+          "pdf_sida": 3,
+          "rubrik": "1 Allriskförsäkring för teknik monterad utomhus"
+        },
+        {
+          "pdf_sida": 3,
+          "rubrik": "1.1 Vem försäkringen gäller för"
+        },
+        {
+          "pdf_sida": 3,
+          "rubrik": "1.1.1 Försäkringstagaren"
+        },
+        {
+          "pdf_sida": 3,
+          "rubrik": "1.1.2 Annan än försäkringstagaren"
+        },
+        {
+          "pdf_sida": 3,
+          "rubrik": "1.2 När försäkringen gäller"
+        },
+        {
+          "pdf_sida": 3,
+          "rubrik": "1.3 Var försäkringen gäller"
+        },
+        {
+          "pdf_sida": 3,
+          "rubrik": "1.4 Försäkrat intresse"
+        },
+        {
+          "pdf_sida": 3,
+          "rubrik": "1.5 Försäkrad egendom och försäkringsbelopp"
+        },
+        {
+          "pdf_sida": 4,
+          "rubrik": "1.6 Självrisk"
+        },
+        {
+          "pdf_sida": 4,
+          "rubrik": "1.7.8 Allriskförsäkring"
+        },
+        {
+          "pdf_sida": 4,
+          "rubrik": "1.7.8.1 Undantag"
+        },
+        {
+          "pdf_sida": 4,
+          "rubrik": "1.7.8.1.1 Undantag för inre orsak"
+        },
+        {
+          "pdf_sida": 4,
+          "rubrik": "1.7.8.1.3 Undantag för skada genom"
+        },
+        {
+          "pdf_sida": 5,
+          "rubrik": "1.7.8.1.4 Undantag för skada på"
+        },
+        {
+          "pdf_sida": 5,
+          "rubrik": "1.7.8.1.5 Undantag för skada som består i"
+        },
+        {
+          "pdf_sida": 6,
+          "rubrik": "1.7.8.1.6 Undantag för skada av annat art"
+        },
+        {
+          "pdf_sida": 6,
+          "rubrik": "1.7.10 Maskinförsäkring (inre orsak)"
+        },
+        {
+          "pdf_sida": 6,
+          "rubrik": "1.7.10.1 Undantag"
+        },
+        {
+          "pdf_sida": 6,
+          "rubrik": "1.7.10.1.1 Undantag för allriskskada enligt 1.7.8"
+        },
+        {
+          "pdf_sida": 6,
+          "rubrik": "1.7.10.1.3 Undantag för skada genom"
+        },
+        {
+          "pdf_sida": 7,
+          "rubrik": "1.7.10.1.6 Undantag för skada av annan art"
+        },
+        {
+          "pdf_sida": 8,
+          "rubrik": "1.10 Skadevärderingsregler"
+        },
+        {
+          "pdf_sida": 8,
+          "rubrik": "1.10.1.1 Egendom som återställs"
+        },
+        {
+          "pdf_sida": 8,
+          "rubrik": "1.10.1.2 Egendom som inte återställs"
+        }
+      ],
+      "layoututtag": "Även roterad text inkluderad; läsordningen kan avvika. Sidvis primärtext finns separat."
+    },
+    {
+      "kod": "P 42:5",
+      "källfil": "Produktansvar Byggherreansvarsförsäkring P42,5.pdf",
+      "sha256_original": "f322b33c814f80982aeb1bb4d7c98563107f0c7337a7104e5a688c989b84b74f",
+      "pdf_sidor": 4,
+      "villkorsdatum": "2027-01-01",
+      "texttecken": 6764,
+      "filer": [
+        {
+          "fil": "p42-5.txt",
+          "sha256": "5632610eb0355c7913f384f2448e46340caee4abb9f12be38ca6aa9166befb9a"
+        },
+        {
+          "fil": "p42-5-tabellayout.txt",
+          "sha256": "455c64e7af71f41562d63057c7baef33634b5161b519038579a0250b5bc3a92c"
+        },
+        {
+          "fil": "p42-5-sidor.json",
+          "sha256": "bf1a5398377154f797001230206355fcf9e169764fa6d768fb5bd2945e2123a3"
+        }
+      ],
+      "sidreferenser": "PDF-sidor börjar på 1 inom detta dokument; inte fortsättning på den tidigare 174-sidiga samlingen.",
+      "status": "Annan version än försäkringsbrevets P 42:4; inväntar bekräftelse",
+      "rubrikindex": [
+        {
+          "pdf_sida": 2,
+          "rubrik": "1.3.1 Trygg-Hansas åtagande ....................... 3"
+        },
+        {
+          "pdf_sida": 2,
+          "rubrik": "1.3.2 Ren förmögenhetsskada ...................... 3"
+        },
+        {
+          "pdf_sida": 2,
+          "rubrik": "1.1 FÖRSÄKRINGSBELOPP ............................. 3 1.3.3 Säkerhetsföreskrifter ............................ 4"
+        },
+        {
+          "pdf_sida": 2,
+          "rubrik": "1.2 SJÄLVRISK .............................................. 3"
+        },
+        {
+          "pdf_sida": 2,
+          "rubrik": "1.3 FÖRSÄKRINGENS OMFATTNING ................. 3"
+        },
+        {
+          "pdf_sida": 3,
+          "rubrik": "1.1 Försäkringsbelopp"
+        },
+        {
+          "pdf_sida": 3,
+          "rubrik": "1.2 Självrisk"
+        },
+        {
+          "pdf_sida": 3,
+          "rubrik": "1.3 Försäkringens omfattning"
+        },
+        {
+          "pdf_sida": 3,
+          "rubrik": "1.3.1 Trygg-Hansas åtagande"
+        },
+        {
+          "pdf_sida": 3,
+          "rubrik": "1.3.2 Ren förmögenhetsskada"
+        },
+        {
+          "pdf_sida": 3,
+          "rubrik": "1.3.2.1 Undantag"
+        },
+        {
+          "pdf_sida": 4,
+          "rubrik": "1.3.3 Säkerhetsföreskrifter"
+        },
+        {
+          "pdf_sida": 4,
+          "rubrik": "1.3.3.1.1 Påföljd när säkerhetsföreskrift inte följts"
+        }
+      ],
+      "avgränsning": "Filnamnets Produktansvar återges som källfil. Faktisk dokumenttitel är Byggherreansvarsförsäkring. Version 5 får inte automatiskt ersätta brevets version 4, trots datum 2027-01-01.",
+      "layoututtag": "Även roterad text inkluderad; läsordningen kan avvika. Sidvis primärtext finns separat."
+    }
+  ],
+  "sidor_totalt": 105,
+  "extraktion": "pdfplumber sidvis text; separat pypdf layoututdrag för tabeller. Källtext inte manuellt omskriven.",
+  "originalets_layout": "Kursivering, gråmarkerade undantag och layout måste kontrolleras i original-PDF vid konkret tolkning."
+}

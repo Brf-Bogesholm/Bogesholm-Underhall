@@ -1,5 +1,5 @@
 {
-  "status": "Registrerat efter beställarens godkännande 2026-11-30; komplettering från mäklaren inväntas",
+  "status": "Fulltext registrerad; kompletterad 2026-12-01 med 105 PDF-sidor. Tre versionsfrågor kvarstår.",
   "datum": "2026-11-30",
   "försäkring": "FORS-FASTIGHET-TRYGGHANSA-2027",
   "källfil": "Säkra BRF Villkor samlade 2026-09.pdf",
@@ -145,27 +145,17 @@
     {
       "kod": "P 42:4",
       "titel": "Byggherreförsäkring",
-      "status": "Inte funnet i samlingen"
-    },
-    {
-      "kod": "P 182:1",
-      "titel": "Allrisk- och maskinförsäkring för teknik monterad utomhus",
-      "status": "Inte funnet i samlingen"
+      "status": "P 42:5, daterad 2027-01-01, mottagen 2026-12-01; annan version än försäkringsbrevet. Bekräftelse av tillämplig version inväntas."
     },
     {
       "kod": "P 51:5",
       "titel": "Sanering mot skadedjur",
-      "status": "Annan faktisk version P 51:4 levererad"
+      "status": "P 51:4 levererad; versions- och Nomor/Rentokil-fråga kvarstår."
     },
     {
       "kod": "A 2:23",
       "titel": "Allmänna avtalsbestämmelser och definitioner",
-      "status": "Annan faktisk version A 2:22 levererad"
-    },
-    {
-      "kod": "Boendeförsäkring 2023-06-01",
-      "titel": "Avsnitt som anges i kollektiv bostadsrättsförsäkring",
-      "status": "Inte funnet som fullständigt separat villkor i samlingen; P 1:11 och SÖ 71 hänvisar till Boendeförsäkringsvillkoret"
+      "status": "A 2:22 levererad; rätt version eller bekräftelse inväntas."
     }
   ],
   "filer": [
@@ -189,5 +179,17 @@
     "sidreferenser": "1-baserade PDF-sidor, oberoende av varje villkors interna sidnumrering",
     "ingen_ändring_av_försäkringsskydd": true
   },
-  "beställaruppgift": "Beställaren har begärt saknade villkor och förtydliganden av övriga synpunkter från försäkringsmäklaren. Svar ännu inte mottaget här."
+  "beställaruppgift": "Komplettering med Boendeförsäkring, P182:1 och P42:5 mottagen 2026-12-01. Tidigare begärda förtydliganden av versioner kvarstår; ingen automatisk bekräftelse från mäklaren härleds ur själva filöverföringen.",
+  "kompletteringar": [
+    {
+      "datum": "2026-12-01",
+      "index": "komplettering-2026-12-01/dokumentindex.json",
+      "sidor": 105,
+      "dokument": [
+        "Boendeförsäkring 2023-06-01",
+        "P 182:1",
+        "P 42:5"
+      ]
+    }
+  ]
 }
