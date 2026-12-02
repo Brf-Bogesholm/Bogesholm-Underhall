@@ -1168,3 +1168,18 @@ version: "1.0"
       - "K-OMAN-FILTER-5612288"
       - "K-OMAN-FILTER-BEKRAFTELSE-20261121"
       - "K-DATUMREGEL-2026-11-13"
+  -
+    id: "A-STARTBOOSTER-LEVERANS-20261112"
+    datum: "2026-11-12"
+    datumkommentar: "Datum enligt följesedel 3515099 på fakturan, inte installationsdatum för fast utrustning."
+    åtgärd: "Inköp/leverans av gemensam startbooster GB40."
+    objekt:
+      - "UT-STARTBOOSTER-GB40-001"
+    placering: "Låst utrymme i Mellangången"
+    faktura: "F-2026-DELMAN-244487"
+    fakturarader:
+      - "F-2026-DELMAN-244487-R1"
+    kostnadsprincip: "Kostnad räknas endast från den unika fakturan."
+    källor:
+      - "K-FAKTUROR-20261202"
+      - "K-FAKTUROR-BEKRAFTELSE-20261202"

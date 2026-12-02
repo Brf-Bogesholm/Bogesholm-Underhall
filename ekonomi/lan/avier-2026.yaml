@@ -28,3 +28,42 @@ avier:
       - "K-UNDERLAG-20261116"
       - "K-KOMPLETTERING-20261116"
     kommentar: "En avisering för ett specifikt lån. Inte föreningens totala låneskuld. Ingen betalning, faktisk amortering, ny utgående skuld eller bokföringsperiodisering antas. Ränta och amortering hålls separata. Ingen kostnad läggs till fakturaregistret."
+  -
+    id: "LA-2026-SBAB-20261120"
+    typ: "Samlad ränteavi för två fastighetslån"
+    administratör: "SBAB Bank AB (publ)"
+    långivare_enligt_avi: "AB Sveriges Säkerställda Obligationer (SCBC)"
+    aviseringsdatum: "2026-11-20"
+    förfallodatum: "2026-12-30"
+    betalningsstatus: "Okänd"
+    betalningsdatum: null
+    fastighetsbeteckning_enligt_avi: "Kävlinge Bågen 1"
+    ränteperiod_från: "2026-10-01"
+    ränteperiod_till: "2026-12-30"
+    ränta: 121262
+    amortering: 0
+    amorteringskommentar: "Ingen amortering debiteras på denna avi; inte uppgift om samtliga lån eller föreningens amortering under året."
+    belopp_att_betala: 121262
+    valuta: "SEK"
+    moms: null
+    lånedelar:
+      -
+        låneobjekt: "LAN-SBAB-01"
+        skuld_före_inbetalning: 10496032
+        räntesats_procent: 3.24
+        ränta: 85018
+      -
+        låneobjekt: "LAN-SBAB-02"
+        skuld_före_inbetalning: 4420000
+        räntesats_procent: 3.28
+        ränta: 36244
+    referenshantering: "Stabila interna låneobjekt används. Lånenummer, tidigare lånenummer, OCR och betalningskonton publiceras inte."
+    dokument:
+      filnamn: "2026-11-30 15-23.pdf"
+      sha256: "1b77cb4167e89e4442ea6370981eeeb441bbeb8117c70c2f046459315ded986e"
+      arkiv: "Föreningens dokumentarkiv"
+      arkivlänk: null
+    kommentar: "Avi och skulduppgifter före inbetalning är inte betalningsbevis. En samlad avi, inte två extra fakturor. Ingen ränta läggs till leverantörsfakturaregistret eller ovanpå rapportutfall."
+    källor:
+      - "K-FAKTUROR-20261202"
+      - "K-FAKTUROR-BEKRAFTELSE-20261202"

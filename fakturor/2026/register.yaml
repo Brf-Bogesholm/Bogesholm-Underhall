@@ -2535,3 +2535,187 @@ fakturor:
       - "K-FASTIGHETSFORS-2027-20261129"
       - "K-FASTIGHETSFORS-GODKANNANDE-20261129"
     kommentar: "Tjänsteperiod 2027, fakturadatum 2026. Ingen installationsåtgärd. OCR och betalningskonton publiceras inte."
+  -
+    id: "F-2026-DELMAN-244487"
+    fakturanummer: "244487"
+    leverantör: "Delman Bildetaljer AB"
+    organisationsnummer: "556116-8914"
+    fakturadatum: "2026-11-15"
+    förfallodatum: "2026-12-15"
+    leveransdatum: "2026-11-12"
+    leveransdatumkälla: "Daterad följesedel 3515099 angiven på fakturan"
+    leveransdatumkommentar: "Följesedelsdatum bevaras före fakturadatum; mottagningsdag inte separat verifierad."
+    objekt:
+      - "UT-STARTBOOSTER-GB40-001"
+    valuta: "SEK"
+    exklusive_moms: 960
+    moms_procent: 25
+    moms: 240
+    öresavrundning: 0
+    att_betala: 1200
+    betalningsstatus: "Okänd"
+    rader:
+      -
+        id: "F-2026-DELMAN-244487-R1"
+        artikelnummer: "GB40"
+        benämning: "BOOSTER 12V 1000A"
+        antal: 1
+        enhet: "st"
+        à_pris_tryckt: 1301
+        belopp_exklusive_moms: 960
+        rabatt_procent: null
+        kommentar: "Tryckt à-pris 1301 kr och debiterat radbelopp 960 kr bevaras separat. Ingen uttrycklig rabattsats anges; ingen procentsats antas."
+    åtgärder:
+      - "A-STARTBOOSTER-LEVERANS-20261112"
+    källor:
+      - "K-FAKTUROR-20261202"
+      - "K-FAKTUROR-BEKRAFTELSE-20261202"
+  -
+    id: "F-2026-OMAN-5733514"
+    fakturanummer: "5733514"
+    leverantör: "Ömangruppen Svenska AB"
+    organisationsnummer: "556418-3522"
+    fakturadatum: "2026-11-25"
+    förfallodatum: "2026-12-25"
+    serviceavtal: "AVT-OMAN-FTX-6543581"
+    period_från: "2027-01-01"
+    period_till: "2027-03-31"
+    period_original: "1:a kvartalet 2027"
+    valuta: "SEK"
+    exklusive_moms: 9491
+    moms_procent: 25
+    moms: 2372.75
+    öresavrundning: 0.25
+    att_betala: 11864
+    betalningsstatus: "Okänd"
+    rader:
+      -
+        id: "F-2026-OMAN-5733514-R1"
+        benämning: "Aconto avtal m normal moms; samarbetsavtal gällande teknisk service"
+        belopp_exklusive_moms: 9491
+    kommentar: "Avtalsavgift/aconto, inte bevis för utfört servicebesök eller byte av filter. Avtalsperioden enligt det äldre kontraktet och fakturans debiteringsperiod hålls isär; inget separat förlängningsbesked härleds."
+    källor:
+      - "K-FAKTUROR-20261202"
+      - "K-FAKTUROR-BEKRAFTELSE-20261202"
+  -
+    id: "F-2026-KAVLINGE-715858"
+    fakturanummer: "715858"
+    leverantör: "Kävlinge kommun, Vatten & Avlopp"
+    organisationsnummer: "212000-1058"
+    fakturadatum: "2026-12-01"
+    förfallodatum: "2026-12-30"
+    period_från: "2026-12-01"
+    period_till: "2026-12-30"
+    anläggning_enligt_faktura: "100705"
+    område: "Högalidsvägen 51–79"
+    valuta: "SEK"
+    exklusive_moms: 24871.1
+    moms_procent: 25
+    moms: 6217.77
+    öresavrundning: 0.13
+    att_betala: 31089
+    betalningsstatus: "Okänd"
+    uppskattad_förbrukning_m3: 688
+    förbrukningsstatus: "Beräknad, inte faktiskt avläst förbrukning för perioden"
+    mätare:
+      -
+        mätarnummer: "5258350057"
+        föregående_avläsning_datum: "2026-08-10"
+        föregående_avläsning_m3: 10352
+        beräknad_ställning_20261201_m3: 11044
+        beräknad_ställning_20261230_m3: 11229
+        uppskattad_periodförbrukning_m3: 185
+        årsförbrukning_enligt_avi_m3: 2256
+        total_årskostnad_enligt_avi_SEK: 221896
+        kommentar: "Årsuppgifter är fakturans beräkningsuppgifter, inte verifierat årsutfall. Exakt fysisk placering för mätaren är inte fastställd."
+      -
+        mätarnummer: "5258350058"
+        föregående_avläsning_datum: "2026-08-10"
+        föregående_avläsning_m3: 9593
+        beräknad_ställning_20261201_m3: 10238
+        beräknad_ställning_20261230_m3: 10411
+        uppskattad_periodförbrukning_m3: 173
+        årsförbrukning_enligt_avi_m3: 2101
+        total_årskostnad_enligt_avi_SEK: 53723
+        kommentar: "Årsuppgifter är fakturans beräkningsuppgifter, inte verifierat årsutfall. Exakt fysisk placering för mätaren är inte fastställd."
+      -
+        mätarnummer: "5258350059"
+        föregående_avläsning_datum: "2026-08-10"
+        föregående_avläsning_m3: 9764
+        beräknad_ställning_20261201_m3: 10432
+        beräknad_ställning_20261230_m3: 10611
+        uppskattad_periodförbrukning_m3: 179
+        årsförbrukning_enligt_avi_m3: 2173
+        total_årskostnad_enligt_avi_SEK: 55564
+        kommentar: "Årsuppgifter är fakturans beräkningsuppgifter, inte verifierat årsutfall. Exakt fysisk placering för mätaren är inte fastställd."
+      -
+        mätarnummer: "5258350060"
+        föregående_avläsning_datum: "2026-08-10"
+        föregående_avläsning_m3: 8437
+        beräknad_ställning_20261201_m3: 9000
+        beräknad_ställning_20261230_m3: 9151
+        uppskattad_periodförbrukning_m3: 151
+        årsförbrukning_enligt_avi_m3: 1834
+        total_årskostnad_enligt_avi_SEK: 46895
+        kommentar: "Årsuppgifter är fakturans beräkningsuppgifter, inte verifierat årsutfall. Exakt fysisk placering för mätaren är inte fastställd."
+    rader:
+      -
+        id: "F-2026-KAVLINGE-715858-R1"
+        benämning: "Uppskattad förbrukning"
+        belopp_inklusive_moms: 4730.45
+        mätarnummer: "5258350057"
+        antal: 185
+        enhet: "m³"
+        à_pris_inklusive_moms: 25.57
+      -
+        id: "F-2026-KAVLINGE-715858-R2"
+        benämning: "Fast avgift"
+        belopp_inklusive_moms: 205.97
+        årsavgift_inklusive_moms: 2506
+      -
+        id: "F-2026-KAVLINGE-715858-R3"
+        benämning: "Bostadsenhetsavgift"
+        belopp_inklusive_moms: 10553.42
+        antal: 75
+        enhet: "bostadsenheter enligt fakturan"
+        årsavgift_per_enhet_inklusive_moms: 1712
+      -
+        id: "F-2026-KAVLINGE-715858-R4"
+        benämning: "Dagvatten gata"
+        belopp_inklusive_moms: 27.45
+        årsavgift_inklusive_moms: 334
+      -
+        id: "F-2026-KAVLINGE-715858-R5"
+        benämning: "Dagvatten fastighet"
+        belopp_inklusive_moms: 2709.87
+        avgiftsunderlag_enligt_faktura: 23383
+        årstaxa_enligt_faktura: 1.41
+        kommentar: "Bevaras enligt fakturan; inte en ny verifiering av fysisk tomtyta."
+      -
+        id: "F-2026-KAVLINGE-715858-R6"
+        benämning: "Uppskattad förbrukning"
+        belopp_inklusive_moms: 4423.61
+        mätarnummer: "5258350058"
+        antal: 173
+        enhet: "m³"
+        à_pris_inklusive_moms: 25.57
+      -
+        id: "F-2026-KAVLINGE-715858-R7"
+        benämning: "Uppskattad förbrukning"
+        belopp_inklusive_moms: 4577.03
+        mätarnummer: "5258350059"
+        antal: 179
+        enhet: "m³"
+        à_pris_inklusive_moms: 25.57
+      -
+        id: "F-2026-KAVLINGE-715858-R8"
+        benämning: "Uppskattad förbrukning"
+        belopp_inklusive_moms: 3861.07
+        mätarnummer: "5258350060"
+        antal: 151
+        enhet: "m³"
+        à_pris_inklusive_moms: 25.57
+    kommentar: "75 bostadsenheter är taxeunderlag enligt fakturan, inte ändrat antal av föreningens 78 lägenheter. Radbeloppen inkluderar moms; de ska inte summeras som nettobelopp. Ingen installations- eller serviceåtgärd skapas av driftfakturan."
+    källor:
+      - "K-FAKTUROR-20261202"
+      - "K-FAKTUROR-BEKRAFTELSE-20261202"

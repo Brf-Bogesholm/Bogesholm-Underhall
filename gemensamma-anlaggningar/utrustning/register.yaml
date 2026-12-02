@@ -712,3 +712,27 @@ objekt:
     källor:
       - "K-ZOLL-INKOP-2020-20261123"
       - "K-ZOLL-BEKRAFTELSE-20261123"
+  -
+    id: "UT-STARTBOOSTER-GB40-001"
+    typ: "startbooster"
+    namn: "Gemensam startbooster GB40, 12 V 1000 A"
+    datastatus: "verifierad"
+    placering: "Låst utrymme i Mellangången"
+    egenskaper:
+      modell: "GB40"
+      tillverkare: null
+      spänning_V: 12
+      ström_A_enligt_faktura: 1000
+      serienummer: null
+      ägare_användning: "Medlemmarnas gemensamma utrustning enligt beställaren"
+      inköpsfaktura: "F-2026-DELMAN-244487"
+      leveransdatum: "2026-11-12"
+      leveransdatumkälla: "Följesedelsdatum angivet på fakturan"
+      garanti: null
+    relationer:
+      []
+    underhållshistorik:
+      - "A-STARTBOOSTER-LEVERANS-20261112"
+    källor:
+      - "K-FAKTUROR-20261202"
+      - "K-FAKTUROR-BEKRAFTELSE-20261202"

@@ -1,0 +1,59 @@
+id: "K-FAKTUROR-20261202"
+registrerad: "2026-12-02"
+beställarbekräftelse:
+  id: "K-FAKTUROR-BEKRAFTELSE-20261202"
+  uppgifter:
+    - "Startboostern förvaras i låst utrymme i Mellangången."
+    - "Den är medlemmarnas gemensamma utrustning."
+dokument:
+  -
+    fil: "2026-11-23 14-58 (1).pdf"
+    sha256: "1ff224be5c66b75079c66c25d254e6f26475c195d82ef505c16f72a7d01d9f92"
+    sidor: 1
+  -
+    fil: "F573351.pdf"
+    sha256: "698fcf86e539aacc455f9fa5cffc6a1a7e4b2ae20c36bb22be1df4ea1b1bf0e7"
+    sidor: 1
+  -
+    fil: "Trygg Hansa 25-4192216 - Bruttofaktura - 1369677.pdf"
+    sha256: "418ba0694545637281514794fc7f3b8f5a8a52e439da38f0e9e745c8e0c89c94"
+    sidor: 2
+  -
+    fil: "2026-11-30 15-23.pdf"
+    sha256: "1b77cb4167e89e4442ea6370981eeeb441bbeb8117c70c2f046459315ded986e"
+    sidor: 2
+  -
+    fil: "715858.pdf"
+    sha256: "99b214d2a90120910a099a4fda6f4fdc8769f9ba2981d13fb58b24118df104bc"
+    sidor: 2
+  -
+    fil: "2026-11-23 14-58.pdf"
+    sha256: "1ff224be5c66b75079c66c25d254e6f26475c195d82ef505c16f72a7d01d9f92"
+    sidor: 1
+registrerade_fakturor:
+  - "F-2026-DELMAN-244487"
+  - "F-2026-OMAN-5733514"
+  - "F-2026-KAVLINGE-715858"
+registrerad_låneavi: "LA-2026-SBAB-20261120"
+utrustning: "UT-STARTBOOSTER-GB40-001"
+dubbletter:
+  -
+    fil: "2026-11-23 14-58 (1).pdf"
+    identisk_med: "2026-11-23 14-58.pdf"
+    hantering: "En enda Delman-faktura och ett utrustningsobjekt registreras."
+  -
+    fil: "Trygg Hansa 25-4192216 - Bruttofaktura - 1369677.pdf"
+    befintlig_faktura: "F-2026-SAKRA-1369677"
+    hantering: "Byte-identisk med tidigare källfil. Ingen ny kostnad eller ändrad betalningsstatus."
+kontroll:
+  nya_fakturor: 3
+  nya_fakturor_att_betala_SEK: 44153
+  låneavier: 1
+  räntebelopp_SEK: 121262
+  nya_utbetalningsunderlag_totalt_SEK: 165415
+  kommentar: "Utbetalningsunderlag är inte bekräftade betalningar. Låneräntan hålls separat från leverantörsfakturorna."
+öppna_uppgifter:
+  - "Samtliga nya betalningsstatusar är okända."
+  - "Startboosterns serienummer och garanti är okända."
+  - "Vattenmätarnas individuella placeringar är inte fastställda; förbrukningen är uppskattad."
+original_publicerade: false
