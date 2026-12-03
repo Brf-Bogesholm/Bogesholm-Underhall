@@ -1,0 +1,41 @@
+id: "AB-RAGNSELLS-ELEKTRONIK-69"
+typ: "Löpande abonnemang för elektronikkärl"
+leverantör: "Ragn-Sells Recycling AB"
+organisationsnummer: "556057-3452"
+status: "Löpande enligt beställarens bekräftelse 2026-12-03"
+antal_kärl: 1
+kärlvolym_liter: 190
+objekt: "UT-ELEKTRONIKKARL-69-001"
+placering: "Miljöhuset i föreningslokalen, Högalidsvägen 69"
+platsobjekt: "U-LOKAL-69"
+platsavgränsning: "Beställarens beskrivning av miljöhuset i föreningslokalen knyts till befintligt lokalobjekt H69. Ingen automatisk likställning med U-MILJOHUS-70 eller ny fjärde miljöhusbyggnad görs."
+startdatum: null
+slutdatum: null
+uppsägningstid: null
+hämtningsintervall: null
+hyra_enligt_faktura:
+  perioder:
+    - "2026-10"
+    - "2026-11"
+  SEK_per_månad_exklusive_moms: 90
+hämtning_enligt_faktura:
+  datum: "2026-11-19"
+  kg: 65
+  framkörning_exklusive_moms: 1227
+  tömning_exklusive_moms: 125
+  behandling_SEK_per_kg_exklusive_moms: 10
+  kommentar: "Priser för detta hämtningstillfälle, inte verifierad allmän prislista."
+prisavisering:
+  källa_faktura: "F-2026-RAGNSELLS-10000324528"
+  gäller_från: "2027-01-01"
+  hyror_höjning_procent: 15
+  försäljningsartiklar_höjning_procent: 18
+  transporter: "Prisreglering aviserad, ingen procentsats anges."
+  status: "Leverantörens avisering på fakturan. Ingen separat accept eller senare fakturerat pris verifierat. Ingen antagen generell 15-procentig höjning av alla tjänster."
+separat_avtal: "AVT-RAGNSELLS-FARLIGT-AVFALL"
+avgränsning: "Rapporteringsavtalet för farligt avfall hålls separat. Denna faktura innehåller ingen särskild rapporteringsavgift och bevisar inte inrapportering till avfallsregistret. Ingen betalning antas."
+fakturor:
+  - "F-2026-RAGNSELLS-10000324528"
+källor:
+  - "K-RAGNSELLS-10000324528-20261203"
+  - "K-RAGNSELLS-ELEKTRONIK-BEKRAFTELSE-20261203"

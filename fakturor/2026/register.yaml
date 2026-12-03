@@ -2719,3 +2719,79 @@ fakturor:
     källor:
       - "K-FAKTUROR-20261202"
       - "K-FAKTUROR-BEKRAFTELSE-20261202"
+  -
+    id: "F-2026-RAGNSELLS-10000324528"
+    fakturanummer: "10000324528"
+    leverantör: "Ragn-Sells Recycling AB"
+    organisationsnummer: "556057-3452"
+    fakturadatum: "2026-11-30"
+    förfallodatum: "2026-12-30"
+    objekt:
+      - "UT-ELEKTRONIKKARL-69-001"
+      - "U-LOKAL-69"
+    placering: "Miljöhuset i föreningslokalen, Högalidsvägen 69"
+    placering_källa: "K-RAGNSELLS-ELEKTRONIK-BEKRAFTELSE-20261203"
+    adress_enligt_faktura: "Högalidsvägen 71–79, Kävlinge"
+    adressavvikelse: "Beställaren anger miljöhuset i föreningslokalen på Högalidsvägen 69. Fakturans 71–79 bevaras som källuppgift, inte faktisk hämtplats."
+    abonnemang: "AB-RAGNSELLS-ELEKTRONIK-69"
+    period_från: "2026-10-01"
+    period_till: "2026-11-30"
+    arbetsdatum:
+      - "2026-11-19"
+    valuta: "SEK"
+    exklusive_moms: 2182
+    moms_procent: 25
+    moms: 545.5
+    öresavrundning: 0.5
+    att_betala: 2728
+    betalningsstatus: "Okänd"
+    rader:
+      -
+        id: "F-2026-RAGNSELLS-10000324528-R1"
+        benämning: "Hyra kärl 190 liter"
+        period_från: "2026-10-01"
+        period_till: "2026-10-31"
+        antal: 1
+        enhet: "månad"
+        à_pris_exklusive_moms: 90
+        belopp_exklusive_moms: 90
+      -
+        id: "F-2026-RAGNSELLS-10000324528-R2"
+        benämning: "Framkörning Styckegods"
+        arbetsdatum: "2026-11-19"
+        antal: 1
+        enhet: "st"
+        à_pris_exklusive_moms: 1227
+        belopp_exklusive_moms: 1227
+      -
+        id: "F-2026-RAGNSELLS-10000324528-R3"
+        benämning: "Tömning"
+        arbetsdatum: "2026-11-19"
+        antal: 1
+        enhet: "st"
+        à_pris_exklusive_moms: 125
+        belopp_exklusive_moms: 125
+      -
+        id: "F-2026-RAGNSELLS-10000324528-R4"
+        benämning: "Behandling Elektronik blandad"
+        arbetsdatum: "2026-11-19"
+        antal: 65
+        enhet: "kg"
+        à_pris_exklusive_moms: 10
+        belopp_exklusive_moms: 650
+        avfallskod_enligt_faktura: "16 02 13*"
+      -
+        id: "F-2026-RAGNSELLS-10000324528-R5"
+        benämning: "Hyra kärl 190 liter"
+        period_från: "2026-11-01"
+        period_till: "2026-11-30"
+        antal: 1
+        enhet: "månad"
+        à_pris_exklusive_moms: 90
+        belopp_exklusive_moms: 90
+    åtgärder:
+      - "A-ELEKTRONIK-HAMTNING-20261119"
+    kommentar: "Fakturans uttryckliga hyresperioder och hämtningens arbetsdatum bevaras. En enda faktura, inte en extra kostnad via abonnemang eller åtgärdsregister. Beställarens personliga kontaktuppgifter, OCR och betalningskonton publiceras inte."
+    källor:
+      - "K-RAGNSELLS-10000324528-20261203"
+      - "K-RAGNSELLS-ELEKTRONIK-BEKRAFTELSE-20261203"

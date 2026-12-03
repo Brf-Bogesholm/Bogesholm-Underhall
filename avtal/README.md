@@ -101,3 +101,7 @@ Uppsägningen 2019 avser **äldre C-00057995 och anslutningsavtal 61258**. Telen
 Senaste signerade avtalet gäller **2026-11-01–2027-03-31**, 930 kr/timme och 1 700 kr/månad i jour, exklusive moms. Salt till marknadspris, månadsfakturering i efterskott. Ingen automatisk förlängning anges. Äldre avtal sparas som prishistorik, inte flera aktuella uppdrag.
 
 Faktura **2017**, 2025-12-05, avser november 2025: **680 minuter (11 timmar 20 minuter)**, **2 150 kg fakturerat salt** och en jourpost; **25 500 kr inklusive moms**. Betalningsstatus okänd. [Vinteruppföljningen](../drift/vinterunderhall/README.md) kan summera minuter och timmar med rätt enhetsomräkning, medan jour hålls separat.
+
+## Ragn-Sells elektronikkärl
+
+[Löpande abonnemang för ett 190-liters elektronikkärl](ragnsells-elektronik.yaml) i miljöhuset i föreningslokalen, Högalidsvägen 69, bekräftat av beställaren 2026-12-03. Skilt från rapporteringsavtalet för farligt avfall. Faktura 10000324528: hyra oktober/november 2026, hämtning av 65 kg elektronik 2026-11-19, totalt 2 728 kr inklusive moms och avrundning. Betalning okänd. Fakturans adress 71–79 bevaras som källavvikelse. Prisavisering från 2027-01-01: hyror +15 %, försäljningsartiklar +18 %, transporter ändras utan angiven procentsats. Ingen generell höjning av samtliga avgifter härleds.

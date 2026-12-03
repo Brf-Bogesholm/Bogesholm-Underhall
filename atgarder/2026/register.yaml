@@ -1183,3 +1183,23 @@ version: "1.0"
     källor:
       - "K-FAKTUROR-20261202"
       - "K-FAKTUROR-BEKRAFTELSE-20261202"
+  -
+    id: "A-ELEKTRONIK-HAMTNING-20261119"
+    datum: "2026-11-19"
+    åtgärd: "Tömning och hämtning av blandad elektronik från 190-literskärl."
+    objekt:
+      - "UT-ELEKTRONIKKARL-69-001"
+      - "U-LOKAL-69"
+    placering: "Miljöhuset i föreningslokalen, Högalidsvägen 69"
+    utförare: "Ragn-Sells Recycling AB"
+    avfallsmängd_kg: 65
+    avfallskod_enligt_faktura: "16 02 13*"
+    faktura: "F-2026-RAGNSELLS-10000324528"
+    fakturarader:
+      - "F-2026-RAGNSELLS-10000324528-R2"
+      - "F-2026-RAGNSELLS-10000324528-R3"
+      - "F-2026-RAGNSELLS-10000324528-R4"
+    kostnadsprincip: "Kostnad räknas enbart från den unika fakturan. Hyresraderna är periodkostnader, inte ytterligare tömningar."
+    källor:
+      - "K-RAGNSELLS-10000324528-20261203"
+      - "K-RAGNSELLS-ELEKTRONIK-BEKRAFTELSE-20261203"

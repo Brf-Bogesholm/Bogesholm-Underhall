@@ -736,3 +736,27 @@ objekt:
     källor:
       - "K-FAKTUROR-20261202"
       - "K-FAKTUROR-BEKRAFTELSE-20261202"
+  -
+    id: "UT-ELEKTRONIKKARL-69-001"
+    typ: "hyrt elektronikkärl"
+    namn: "Elektronikkärl 190 liter i miljöhuset vid föreningslokalen"
+    datastatus: "verifierad"
+    placering: "Miljöhuset i föreningslokalen, Högalidsvägen 69"
+    egenskaper:
+      antal: 1
+      volym_liter: 190
+      dispositionsform: "Hyra genom löpande abonnemang"
+      leverantör: "Ragn-Sells Recycling AB"
+      abonnemang: "AB-RAGNSELLS-ELEKTRONIK-69"
+      serienummer: null
+      leveransdatum: null
+      kommentar: "Befintligt hyrt kärl, inte nyinköpt utrustning. Leverans-/installationsdatum härleds inte från månadshyran."
+    relationer:
+      -
+        typ: "located_in"
+        objekt: "U-LOKAL-69"
+    underhållshistorik:
+      - "A-ELEKTRONIK-HAMTNING-20261119"
+    källor:
+      - "K-RAGNSELLS-10000324528-20261203"
+      - "K-RAGNSELLS-ELEKTRONIK-BEKRAFTELSE-20261203"

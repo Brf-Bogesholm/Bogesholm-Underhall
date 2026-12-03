@@ -1,0 +1,22 @@
+id: "K-RAGNSELLS-10000324528-20261203"
+registrerad: "2026-12-03"
+beställarbekräftelse:
+  id: "K-RAGNSELLS-ELEKTRONIK-BEKRAFTELSE-20261203"
+  uppgifter:
+    - "Hämtplats och kärlplacering är miljöhuset i föreningslokalen, Högalidsvägen 69."
+    - "Föreningen har ett löpande abonnemang med ett elektronikkärl."
+dokument:
+  fil: "10000324528.pdf"
+  sha256: "d5e66c22dc9719c5c9f9e7f52521755feb26e0be6ad792472f12f1971582543e"
+  sidor: 2
+faktura: "F-2026-RAGNSELLS-10000324528"
+abonnemang: "AB-RAGNSELLS-ELEKTRONIK-69"
+utrustning: "UT-ELEKTRONIKKARL-69-001"
+åtgärd: "A-ELEKTRONIK-HAMTNING-20261119"
+kontroll:
+  fakturarader: 5
+  fakturatotal_SEK: 2728
+  mängd_elektronik_kg: 65
+  antal_kärl: 1
+källavvikelse: "Högalidsvägen 71–79 i fakturan ersätts som faktisk placering av beställarens uppgift 69; originaladressen bevaras."
+original_publicerat: false
