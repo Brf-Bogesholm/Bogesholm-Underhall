@@ -5,6 +5,7 @@ beställarbekräftelse:
   uppgifter:
     - "Hämtplats och kärlplacering är miljöhuset i föreningslokalen, Högalidsvägen 69."
     - "Föreningen har ett löpande abonnemang med ett elektronikkärl."
+    - "Miljöhuset på adress 69 betjänar adresserna 71–79. Fakturan är korrekt angiven."
 dokument:
   fil: "10000324528.pdf"
   sha256: "d5e66c22dc9719c5c9f9e7f52521755feb26e0be6ad792472f12f1971582543e"
@@ -18,5 +19,5 @@ kontroll:
   fakturatotal_SEK: 2728
   mängd_elektronik_kg: 65
   antal_kärl: 1
-källavvikelse: "Högalidsvägen 71–79 i fakturan ersätts som faktisk placering av beställarens uppgift 69; originaladressen bevaras."
 original_publicerat: false
+adressförklaring: "Fysisk placering 69 och betjänat område 71–79 är skilda uppgifter. Tidigare notering om källavvikelse rättad enligt beställaren."

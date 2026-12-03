@@ -2732,7 +2732,6 @@ fakturor:
     placering: "Miljöhuset i föreningslokalen, Högalidsvägen 69"
     placering_källa: "K-RAGNSELLS-ELEKTRONIK-BEKRAFTELSE-20261203"
     adress_enligt_faktura: "Högalidsvägen 71–79, Kävlinge"
-    adressavvikelse: "Beställaren anger miljöhuset i föreningslokalen på Högalidsvägen 69. Fakturans 71–79 bevaras som källuppgift, inte faktisk hämtplats."
     abonnemang: "AB-RAGNSELLS-ELEKTRONIK-69"
     period_från: "2026-10-01"
     period_till: "2026-11-30"
@@ -2795,3 +2794,5 @@ fakturor:
     källor:
       - "K-RAGNSELLS-10000324528-20261203"
       - "K-RAGNSELLS-ELEKTRONIK-BEKRAFTELSE-20261203"
+    betjänat_område: "Högalidsvägen 71–79"
+    adressförklaring: "Miljöhuset är placerat på Högalidsvägen 69 och betjänar adresserna 71–79. Fakturans adressuppgift är korrekt enligt beställarens förtydligande 2026-12-03."

@@ -751,6 +751,7 @@ objekt:
       serienummer: null
       leveransdatum: null
       kommentar: "Befintligt hyrt kärl, inte nyinköpt utrustning. Leverans-/installationsdatum härleds inte från månadshyran."
+      betjänat_område: "Högalidsvägen 71–79"
     relationer:
       -
         typ: "located_in"
